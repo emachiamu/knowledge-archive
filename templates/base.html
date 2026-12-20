@@ -32,6 +32,7 @@
     <nav class="site-nav" aria-label="Primary">
       <a href="{{ '../' if page_type in ['category'] else '' }}index.html" {% if page_type == 'home' %}aria-current="page"{% endif %}>Catalog</a>
       <a href="{{ '../' if page_type in ['category'] else '' }}search.html" {% if page_type == 'search' %}aria-current="page"{% endif %}>Search</a>
+      <a href="{{ '../' if page_type in ['category'] else '' }}add.html" {% if page_type == 'add' %}aria-current="page"{% endif %}>Add</a>
       <button id="random-btn" type="button" title="Open a random article">Random</button>
       <button id="theme-toggle" type="button" aria-label="Toggle dark mode">
         <span class="theme-icon" aria-hidden="true">◐</span>

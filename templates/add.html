@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block title %}Add a link — {{ site_title }}{% endblock %}
+
+{% block breadcrumbs %}
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <a href="index.html">Catalog</a>
+  <span aria-hidden="true">/</span>
+  <span aria-current="page">Add</span>
+</nav>
+{% endblock %}
+
+{% block content %}
+<section class="search-page">
+  <h1>Add a link</h1>
+  <form id="add-form" class="add-form" data-vault-repo="{{ vault_repo }}" data-vault-file="{{ vault_file }}" data-site-repo="{{ site_repo }}">
+    <label for="add-url">Wikipedia link</label>
+    <input id="add-url" type="url" placeholder="https://en.wikipedia.org/wiki/…" autocomplete="off" required>
+
+    <label for="add-title">Title</label>
+    <input id="add-title" type="text" autocomplete="off" required>
+
+    <label for="add-category">Category</label>
+    <select id="add-category">
+      {% for cat in categories %}
+      <option value="{{ cat.slug }}">{{ cat.name }}</option>
+      {% endfor %}
+    </select>
+
+    <div id="token-field" class="add-token">
+      <label for="add-token">GitHub access token (asked once, stored only in this browser)</label>
+      <input id="add-token" type="password" autocomplete="off">
+    </div>
+
+    <button id="add-submit" type="submit">Add to archive</button>
+    <button id="token-forget" type="button" hidden>Forget token on this device</button>
+  </form>
+  <p id="add-status" class="search-status" role="status"></p>
+</section>
+<script src="static/add.js"></script>
+{% endblock %}

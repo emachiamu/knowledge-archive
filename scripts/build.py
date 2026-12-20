@@ -17,7 +17,9 @@ Usage:
     python scripts/build.py --offline    # skip fetching entirely, use cache only
 """
 import argparse
+import hashlib
 import json
+import os
 import re
 import shutil
 import sys
@@ -34,7 +36,15 @@ from urllib3.util.retry import Retry
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 ROOT = Path(__file__).resolve().parent.parent
-CONTENT_MD = ROOT / "content" / "archive.md"
+# The workflow points ARCHIVE_SOURCE at the Zettelkasten in the Obsidian vault.
+# content/archive.md is only a snapshot used when that is not available.
+CONTENT_MD = Path(os.environ.get("ARCHIVE_SOURCE") or ROOT / "content" / "archive.md")
+FINGERPRINT_FILE = ROOT / "data" / "source.sha256"
+
+# Where the "Add a link" page writes, and which repository it asks to rebuild.
+VAULT_REPO = "emachiamu/Obsidian-alter-ego"
+VAULT_FILE = "Source material/Zettelkasten.md"
+SITE_REPO = "emachiamu/knowledge-archive"
 CACHE_FILE = ROOT / "data" / "cache.json"
 TEMPLATES_DIR = ROOT / "templates"
 STATIC_DIR = ROOT / "static"
@@ -281,87 +291,11 @@ def enrich_categories(categories: List[Dict], refresh: bool = False, offline: bo
         "redirected": 0,
     }
     
-    # Manual fixes for known problematic titles
-    manual_fixes = {
-        "King%27s_College_Chapel,_Cambridge": "King's College Chapel, Cambridge",
-        "Lion_Gate,_Mycenae": "Lion Gate",
-        "Massimiliano_Locatelli": "Massimiliano Locatelli",
-        "Fogong_Temple_Wooden_Pagoda": "Fogong Temple Pagoda",
-        "Doge%27s_Palace": "Doge's Palace",
-        "Rurik%C5%8D-ji": "Rurikō-ji",
-        "Sir_John_Soane%27s_Museum": "Sir John Soane's Museum",
-        "Speakers%27_Corner": "Speakers' Corner",
-        "St._Mary%27s_Cathedral,_Tokyo": "St. Mary's Cathedral, Tokyo",
-        "Trajan%27s_Kiosk": "Trajan's Kiosk",
-        "Arnold_B%C3%B6cklin": "Arnold Böcklin",
-        "Jupiter_and_Semele_(Moreau)": "Jupiter and Semele",
-        "Artist%27s_Shit": "Artist's Shit",
-        "Banditaccia_necropolis": "Banditaccia Necropolis",
-        "Trompe-l%27%C5%93il": "Trompe-l'œil",
-        "Faberg%C3%A9_egg": "Fabergé egg",
-        "Aberration-corrected_electron_microscope": "Aberration-corrected transmission electron microscopy",
-        "Lempel%E2%80%93Ziv%E2%80%93Markov_chain_algorithm": "Lempel–Ziv–Markov chain algorithm",
-        "Curva_di_B%C3%A9zier": "Curva di Bézier",
-        "Pascal%27s_calculator": "Pascal's calculator",
-        "Carl_Friedrich_von_Weizs%C3%A4cker": "Carl Friedrich von Weizsäcker",
-        "Maxwell%27s_demon": "Maxwell's demon",
-        "Elitzur%E2%80%93Vaidman_bomb_tester": "Elitzur–Vaidman bomb tester",
-        "Gruppo_di_Poincar%C3%A9": "Gruppo di Poincaré",
-        "Hilbert%27s_problems": "Hilbert's problems",
-        "Mach%E2%80%93Zehnder_interferometer": "Mach–Zehnder interferometer",
-        "Moir%C3%A9_pattern": "Moiré pattern",
-        "Landauer%27s_principle": "Landauer's principle",
-        "Sol%C3%A8r%27s_theorem": "Solèr's theorem",
-        "Bell%27s_theorem": "Bell's theorem",
-        "Teorema_di_Rouch%C3%A9-Capelli": "Teorema di Rouché-Capelli",
-        "Assassination_attempt_on_Pope_John_Paul_II": "Attempted assassination of Pope John Paul II",
-        "Government_of_the_Nine": "The Nine",
-        "Hermann_G%C3%B6ring": "Hermann Göring",
-        "Lorenzo_de%27_Medici": "Lorenzo de' Medici",
-        "Men%C3%A9ndez_brothers": "Menéndez brothers",
-        "Capitoline_Geese": "Capitoline Geese",
-        "Rudolf_H%C3%B6%C3%9F": "Rudolf Höss",
-        "2010_Smolensk_air_disaster": "Smolensk air disaster",
-        "2011_T%C5%8Dhoku_earthquake_and_tsunami": "2011 Tōhoku earthquake and tsunami",
-        "A_Lover%27s_Discourse:_Fragments": "A Lover's Discourse",
-        "Barlaam_and_Iosaphat": "Barlaam and Josaphat",
-        "Accabadora": "Accabadora",
-        "Georg_G%C3%A4nswein": "Georg Gänswein",
-        "J%C5%ABrat%C4%97_and_Kastytis": "Jūratė and Kastytis",
-        "Alcestis_(Euripides)": "Alcestis",
-        "Gian_Antonio_Cibotto": "Gian Antonio Cibotto",
-        "Myricae": "Myricae",
-        "Stanis%C5%82aw_Lem": "Stanisław Lem",
-        "On_Literature_(Eco)": "On Literature",
-        "L%27armata_Brancaleone": "L'armata Brancaleone",
-        "L%27eclisse": "L'eclisse",
-        "Roman_Pola%C5%84ski": "Roman Polanski",
-        "Belzeb%C3%B9": "Belzebù",
-        "Colombe_d%27Or": "Colombe d'Or",
-        "Ne_sutor_ultra_crepidam": "Sutor, ne ultra crepidam",
-        "Testa_di_moro": "Testa di moro",
-        "Christie%27s": "Christie's",
-        "Sotheby%27s": "Sotheby's",
-    }
-    
     for cat in categories:
         for entry in cat["entries"]:
             url = entry["url"]
             
-            # Extract the page title from the URL and decode it
             _, page_title = wiki_lang_and_title(url)
-            
-            # Check if we have a manual fix for this title
-            if page_title in manual_fixes:
-                corrected = manual_fixes[page_title]
-                if corrected != page_title:
-                    print(f"  🔧 Manual fix: {page_title} -> {corrected}")
-                    # Reconstruct the URL with the corrected title
-                    lang, _ = wiki_lang_and_title(url)
-                    encoded_corrected = urllib.parse.quote(corrected)
-                    url = f"https://{lang}.wikipedia.org/wiki/{encoded_corrected}"
-                    entry["url"] = url
-                    page_title = corrected
             
             # Check cache
             cached = cache.get(url)
@@ -513,6 +447,14 @@ def build_site(categories: List[Dict]):
         encoding="utf-8",
     )
 
+    # Add-a-link page
+    add_tpl = env.get_template("add.html")
+    (OUTPUT_DIR / "add.html").write_text(
+        add_tpl.render(**common_ctx, page_type="add", vault_repo=VAULT_REPO,
+                       vault_file=VAULT_FILE, site_repo=SITE_REPO),
+        encoding="utf-8",
+    )
+
     # 404 page
     if (TEMPLATES_DIR / "404.html").exists():
         tpl404 = env.get_template("404.html")
@@ -550,11 +492,23 @@ def build_site(categories: List[Dict]):
 # main
 # ---------------------------------------------------------------------------
 
+def fingerprint(categories: List[Dict]) -> str:
+    """Hash of what would be published; edits elsewhere in the note don't count."""
+    return hashlib.sha256(json.dumps(categories, sort_keys=True).encode("utf-8")).hexdigest()
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--refresh", action="store_true", help="Ignore cache, re-fetch every URL")
     parser.add_argument("--offline", action="store_true", help="Never touch the network; cache only")
+    parser.add_argument("--changed", action="store_true",
+                        help="Only report whether the links differ from the last complete build")
     args = parser.parse_args()
+
+    if args.changed:
+        old = FINGERPRINT_FILE.read_text().strip() if FINGERPRINT_FILE.exists() else ""
+        print("true" if fingerprint(parse_archive(CONTENT_MD)) != old else "false")
+        return
 
     print("=" * 60)
     print("📚 Knowledge Archive Build")
@@ -564,8 +518,16 @@ def main():
     total = sum(len(c["entries"]) for c in categories)
     print(f"📄 Parsed {len(categories)} categories, {total} articles from {CONTENT_MD.name}")
 
+    if not total:
+        sys.exit("No links found - refusing to publish an empty site.")
+    digest = fingerprint(categories)
+
     categories = enrich_categories(categories, refresh=args.refresh, offline=args.offline)
     build_site(categories)
+
+    # Articles that failed to fetch are retried at the next change or push.
+    if not args.offline:
+        FINGERPRINT_FILE.write_text(digest + "\n")
     
     print("\n" + "=" * 60)
     print("✅ Build complete!")

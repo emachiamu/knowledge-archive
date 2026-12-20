@@ -1,7 +1,5 @@
-This file is a collection of wikipedia article links ranging different topics. The aim is to have an archive from which I can easily retrive information when my mind fails. Other wikipedia links are found in the README_.txt files of the university courses; once an exams is passed, its links are incorporated in this list. The article are mainly general knownledge topics (with some exeptions in the STEM categories), while the reaserch-focused articles are saved in the README_SOURCE.txt file. 
-
-
 ARCHITECTURE [[architecture]]
+Aldo Rossi: https://en.wikipedia.org/wiki/Aldo_Rossi
 Arco di Tito: https://en.wikipedia.org/wiki/Arch_of_Titus
 Arco di Costantino: https://en.wikipedia.org/wiki/Arch_of_Constantine
 Arco catenario: https://en.wikipedia.org/wiki/Catenary_arch
@@ -16,25 +14,28 @@ Ca' d'Oro: https://en.wikipedia.org/wiki/Ca%27_d%27Oro
 Campidoglio: https://en.wikipedia.org/wiki/Capitoline_Hill
 Cappella Sansevero: https://en.wikipedia.org/wiki/Sansevero_Chapel
 Cardiff Castle: https://en.wikipedia.org/wiki/Cardiff_Castle
-Carlo Ratti: https://en.wikipedia.org/wiki/Carlo_Ratti
+Carlo Ratti: https://en.wikipedia.org/wiki/Carlo_Ratti_(architect)
 Cariatide: https://en.wikipedia.org/wiki/Caryatid
 Castel Sant'Angelo: https://en.wikipedia.org/wiki/Castel_Sant%27Angelo
 Cattedrale di Notre-Dame: https://en.wikipedia.org/wiki/Notre-Dame_de_Paris
 Cattedrale di Santa Maria del Fiore: https://en.wikipedia.org/wiki/Florence_Cathedral
 César Manrique: https://en.wikipedia.org/wiki/C%C3%A9sar_Manrique
-Chiesa di Brou: https://en.wikipedia.org/wiki/Royal_Monastery_of_Brou
+Chiesa di Brou: https://en.wikipedia.org/wiki/Monastery_of_Brou
 Chiesa di Sant'Agnese in Agone: https://en.wikipedia.org/wiki/Sant%27Agnese_in_Agone
 Christo and Jeanne-Claude: https://en.wikipedia.org/wiki/Christo_and_Jeanne-Claude
 Chrysler Building: https://en.wikipedia.org/wiki/Chrysler_Building
 Classicismo socialista: https://en.wikipedia.org/wiki/Socialist_classicism
 Colonna Traiana: https://en.wikipedia.org/wiki/Trajan%27s_Column
 Court of the Lions: https://en.wikipedia.org/wiki/Court_of_the_Lions
+Diébédo Francis Kéré: https://en.wikipedia.org/wiki/Di%C3%A9b%C3%A9do_Francis_K%C3%A9r%C3%A9
 Dome of the Rock: https://en.wikipedia.org/wiki/Dome_of_the_Rock
 Domus Aurea: https://en.wikipedia.org/wiki/Domus_Aurea
 Duomo di Milano: https://en.wikipedia.org/wiki/Milan_Cathedral
 Eames House: https://en.wikipedia.org/wiki/Eames_House
-Ed-Deir, Petra: https://en.wikipedia.org/wiki/Ed-Deir,_Petra
+Ed-Deir, Petra: https://en.wikipedia.org/wiki/Al-Deir
+Eero Saarinen: https://en.wikipedia.org/wiki/Eero_Saarinen
 Einstein Tower: https://en.wikipedia.org/wiki/Einstein_Tower
+Elbphilharmonie: https://it.wikipedia.org/wiki/Elbphilharmonie
 Fontana dei Quattro Fiumi: https://en.wikipedia.org/wiki/Fountain_of_the_Four_Rivers
 Foro Romano: https://en.wikipedia.org/wiki/Roman_Forum
 Francesco Borromini: https://en.wikipedia.org/wiki/Francesco_Borromini
@@ -47,9 +48,12 @@ Hagia Sophia: https://en.wikipedia.org/wiki/Hagia_Sophia
 Headquarters of the French Communist Party: https://en.wikipedia.org/wiki/Headquarters_of_the_French_Communist_Party
 Hearst Castle: https://en.wikipedia.org/wiki/Hearst_Castle
 Holy Cross Church, Warsaw: https://en.wikipedia.org/wiki/Holy_Cross_Church,_Warsaw
+Isamu  Noguchi: https://en.wikipedia.org/wiki/Isamu_Noguchi
 Karnak: https://en.wikipedia.org/wiki/Karnak
 King's College Chapel, Cambridge: https://en.wikipedia.org/wiki/King%27s_College_Chapel,_Cambridge
 Kowloon Walled City: https://en.wikipedia.org/wiki/Kowloon_Walled_City
+Jacques Herzog: https://en.wikipedia.org/wiki/Jacques_Herzog
+La Defence: https://en.wikipedia.org/wiki/La_D%C3%A9fense
 Leighton House: https://en.wikipedia.org/wiki/Leighton_House
 Lion Gate: https://en.wikipedia.org/wiki/Lion_Gate,_Mycenae
 Louis Vuitton Foundation: https://en.wikipedia.org/wiki/Louis_Vuitton_Foundation
@@ -78,15 +82,18 @@ Pantheon (Parigi): https://en.wikipedia.org/wiki/Pantheon,_Paris
 Pantheon, Rome: https://en.wikipedia.org/wiki/Pantheon,_Rome
 Pavilion of Prince Teng: https://en.wikipedia.org/wiki/Tengwang_Pavilion
 Periptero: https://en.wikipedia.org/wiki/Peripteros
+Pierre de Meuron: https://en.wikipedia.org/wiki/Pierre_de_Meuron
 Polifora: https://en.wikipedia.org/wiki/Mullioned_window
 Porta del Paradiso: https://en.wikipedia.org/wiki/Gates_of_Paradise
 Porta del Popolo: https://en.wikipedia.org/wiki/Porta_del_Popolo
 Potala Palace: https://en.wikipedia.org/wiki/Potala_Palace
+Pritzker Architecture Prize: https://en.wikipedia.org/wiki/Pritzker_Architecture_Prize
 Pronao: https://en.wikipedia.org/wiki/Pronaos
 Quinta da Regaleira: https://en.wikipedia.org/wiki/Quinta_da_Regaleira
 Romanesque architecture: https://en.wikipedia.org/wiki/Romanesque_architecture
 Royal Crescent: https://en.wikipedia.org/wiki/Royal_Crescent
 Rurikoji: https://en.wikipedia.org/wiki/Rurik%C5%8D-ji
+SANAA: https://en.wikipedia.org/wiki/SANAA
 Santa Maria della Salute: https://en.wikipedia.org/wiki/Santa_Maria_della_Salute
 Santiago Calatrava: https://en.wikipedia.org/wiki/Santiago_Calatrava
 Santuario di Fushimi Inari-taisha: https://en.wikipedia.org/wiki/Fushimi_Inari-taisha
@@ -110,6 +117,7 @@ Villa dei Misteri: https://en.wikipedia.org/wiki/Villa_of_the_Mysteries
 Villa Barbaro: https://en.wikipedia.org/wiki/Villa_Barbaro
 Villa Medici: https://en.wikipedia.org/wiki/Villa_Medici,_Rome
 Villa Savoye: https://en.wikipedia.org/wiki/Villa_Savoye
+Yasuhisa Toyota: https://en.wikipedia.org/wiki/Yasuhisa_Toyota
 Yingzao Fashi: https://en.wikipedia.org/wiki/Yingzao_Fashi
 Zaha Hadid: https://en.wikipedia.org/wiki/Zaha_Hadid
 
@@ -140,6 +148,7 @@ Helen Frankenthaler: https://en.wikipedia.org/wiki/Helen_Frankenthaler
 Il pensatore: https://en.wikipedia.org/wiki/The_Thinker
 Jackson Pollock: https://en.wikipedia.org/wiki/Jackson_Pollock
 Jupiter and Semele: https://en.wikipedia.org/wiki/Jupiter_and_Semele_(Moreau)
+Kurt Schwitters: https://en.wikipedia.org/wiki/Kurt_Schwitters
 L'isola dei morti (Bocklin): https://en.wikipedia.org/wiki/Isle_of_the_Dead_(painting)
 Marina Abramovic: https://en.wikipedia.org/wiki/Marina_Abramovi%C4%87
 Merda d'artista: https://en.wikipedia.org/wiki/Artist%27s_Shit
@@ -163,40 +172,55 @@ Vergine delle rocce: https://it.wikipedia.org/wiki/Vergine_delle_rocce
 William Hogarth: https://en.wikipedia.org/wiki/William_Hogarth
 Wolfgang Beltracchi: https://en.wikipedia.org/wiki/Wolfgang_Beltracchi
 Yayoi Kusama: https://en.wikipedia.org/wiki/Yayoi_Kusama
+Yves Klein: https://en.wikipedia.org/wiki/Yves_Klein
 
 MUSIC [[music]]
 
+Aaron Copland: https://en.wikipedia.org/wiki/Aaron_Copland
 Anton Bruckner: https://it.wikipedia.org/wiki/Anton_Bruckner
 Alexander Scriabin: https://en.wikipedia.org/wiki/Alexander_Scriabin
+Alfred Brendel: https://en.wikipedia.org/wiki/Alfred_Brendel
+Artur Schnabel: https://en.wikipedia.org/wiki/Artur_Schnabel
 Arturo Toscanini: https://en.wikipedia.org/wiki/Arturo_Toscanini
 Bruno Rigutto: https://en.wikipedia.org/wiki/Bruno_Rigutto
+Carl Czerny: https://en.wikipedia.org/wiki/Carl_Czerny
 Chung Myung whun: https://it.wikipedia.org/wiki/Chung_Myung-whun
 Curtis Institute of Music: https://en.wikipedia.org/wiki/Curtis_Institute_of_Music
+Dmitri_Shostakovich: https://en.wikipedia.org/wiki/Dmitri_Shostakovich
 Glenn Gould: https://en.wikipedia.org/wiki/Glenn_Gould
+Herbert von Karajan: https://en.wikipedia.org/wiki/Herbert_von_Karajan
+Igor Stravinsky: https://en.wikipedia.org/wiki/Igor_Stravinsky
 Ivo Pogorelich: https://en.wikipedia.org/wiki/Ivo_Pogorelich
+Joe Hisaishi: https://en.wikipedia.org/wiki/Joe_Hisaishi
+John Cage: https://en.wikipedia.org/wiki/John_Cage
 John Zorn: https://en.wikipedia.org/wiki/John_Zorn
 Jorge Bolet: https://it.wikipedia.org/wiki/Jorge_Bolet
 Karlheinz Stockhausen: https://en.wikipedia.org/wiki/Karlheinz_Stockhausen
 Klezmer: https://en.wikipedia.org/wiki/Klezmer
+Krystian Zimerman: https://en.wikipedia.org/wiki/Krystian_Zimerman
 Koyaanisqatsi: https://en.wikipedia.org/wiki/Koyaanisqatsi
 Leonard Bernstein: https://en.wikipedia.org/wiki/Leonard_Bernstein
 Lorenzo Senni: https://en.wikipedia.org/wiki/Lorenzo_Senni
+Margrave Christian Ludwig of Brandenburg-Schwedt: https://en.wikipedia.org/wiki/Margrave_Christian_Ludwig_of_Brandenburg-Schwedt
 Maria Callas: https://en.wikipedia.org/wiki/Maria_Callas
 Martha Argerich: https://en.wikipedia.org/wiki/Martha_Argerich
 Max Richter: https://en.wikipedia.org/wiki/Max_Richter
+Merzbow: https://en.wikipedia.org/wiki/Merzbow
 Nino Rota: https://en.wikipedia.org/wiki/Nino_Rota
 Otello: https://it.wikipedia.org/wiki/Otello
 Philip Glass: https://en.wikipedia.org/wiki/Philip_Glass
+Pyotr Ilyich Tchaikovsky: https://en.wikipedia.org/wiki/Pyotr_Ilyich_Tchaikovsky
 Rhapsody on a Theme of Paganini: https://en.wikipedia.org/wiki/Rhapsody_on_a_Theme_of_Paganini
 Rick Rubin: https://en.wikipedia.org/wiki/Rick_Rubin
 Sergei Prokofiev: https://en.wikipedia.org/wiki/Sergei_Prokofiev
+Yunchan Lim: https://en.wikipedia.org/wiki/Yunchan_Lim
 Yuja Wang: https://en.wikipedia.org/wiki/Yuja_Wang
 
 COMPUTER SCIENCE, ELECTRONICS AND TECHNOLOGIES [[computer science]], [[electronics]]
 
 Aberration-corrected transmission electron microscopy: https://en.wikipedia.org/wiki/Aberration-corrected_electron_microscope
 Active-pixel sensor: https://en.wikipedia.org/wiki/Active-pixel_sensor
-Algoritmo Lempel-Ziv-Markov: https://en.wikipedia.org/wiki/Lempel%E2%80%93Ziv%E2%80%93Markov_chain_algorithm
+Algoritmo Lempel-Ziv-Markov: https://en.wikipediaorgwikiLempel%E2%80%93Ziv%E2%80%93Markov_chain_algorithm
 Assembly language: https://en.wikipedia.org/wiki/Assembly_language
 Avalanche photodiode: https://en.wikipedia.org/wiki/Avalanche_photodiode
 Curva di Bezier: https://it.wikipedia.org/wiki/Curva_di_B%C3%A9zier
@@ -216,6 +240,7 @@ LZ77 and LZ78: https://en.wikipedia.org/wiki/LZ77_and_LZ78
 MEMS: https://en.wikipedia.org/wiki/Microelectromechanical_systems
 Netscape Navigator: https://en.wikipedia.org/wiki/Netscape_Navigator
 Pascalina: https://en.wikipedia.org/wiki/Pascal%27s_calculator
+Precision Time Protocol: https://en.wikipedia.org/wiki/Precision_Time_Protocol
 RSA (crittografia): https://en.wikipedia.org/wiki/RSA_(cryptosystem)
 Scanning electron microscope: https://en.wikipedia.org/wiki/Scanning_electron_microscope
 Steganografia: https://en.wikipedia.org/wiki/Steganography
@@ -261,6 +286,7 @@ Esperimento di Miller-Urey: https://it.wikipedia.org/wiki/Esperimento_di_Miller-
 Esponente di Ljapunov: https://it.wikipedia.org/wiki/Esponente_di_Ljapunov
 Felix Bloch: https://it.wikipedia.org/wiki/Felix_Bloch
 Fonone: https://en.wikipedia.org/wiki/Phonon
+Franco Rasetti: https://en.wikipedia.org/wiki/Franco_Rasetti
 Frattale: https://en.wikipedia.org/wiki/Fractal
 Fuzzball (string theory): https://en.wikipedia.org/wiki/Fuzzball_(string_theory)
 Galois group: https://en.wikipedia.org/wiki/Galois_group
@@ -320,6 +346,7 @@ Wu experiment: https://en.wikipedia.org/wiki/Wu_experiment
 HISTORY [[history]]
 
 Alexei Stakhanov: https://en.wikipedia.org/wiki/Alexei_Stakhanov
+AlphaBay: https://en.wikipedia.org/wiki/AlphaBay
 Attentato a Giovanni Paolo II: https://en.wikipedia.org/wiki/Assassination_attempt_on_Pope_John_Paul_II
 Attentato alla metropolitana di Tokyo: https://en.wikipedia.org/wiki/Tokyo_subway_sarin_attack
 Assedio di Waco: https://en.wikipedia.org/wiki/Waco_siege
@@ -363,6 +390,7 @@ Ramesses II: https://en.wikipedia.org/wiki/Ramesses_II
 Ratto delle Sabine: https://en.wikipedia.org/wiki/Rape_of_the_Sabine_Women
 Regina Cristina di Svezia: https://en.wikipedia.org/wiki/Christina,_Queen_of_Sweden
 Reinhard Heydrich: https://en.wikipedia.org/wiki/Reinhard_Heydrich
+Rote Armee Fraktion: https://it.wikipedia.org/wiki/Rote_Armee_Fraktion
 Rudolf Hess: https://en.wikipedia.org/wiki/Rudolf_Hess
 Rudolf Hoss: https://en.wikipedia.org/wiki/Rudolf_H%C3%B6%C3%9F
 Sadiq Khan: https://en.wikipedia.org/wiki/Sadiq_Khan
@@ -387,10 +415,13 @@ Aporia: https://en.wikipedia.org/wiki/Aporia
 Aprosdoketon: https://en.wikipedia.org/wiki/Paraprosdokian
 Ascetismo: https://en.wikipedia.org/wiki/Asceticism
 Cinque vie (Tommaso d'Aquino): https://en.wikipedia.org/wiki/Five_Ways_(Aquinas)
+Claire Bishop: https://en.wikipedia.org/wiki/Claire_Bishop
 Donna Haraway: https://en.wikipedia.org/wiki/Donna_Haraway
 Esistenzialismo: https://en.wikipedia.org/wiki/Existentialism
 Frammenti di un discorso amoroso: https://en.wikipedia.org/wiki/A_Lover%27s_Discourse:_Fragments
+Franco Berardi: https://en.wikipedia.org/wiki/Franco_Berardi
 Il mito di Sisifo: https://en.wikipedia.org/wiki/The_Myth_of_Sisyphus
+Jean-François Lyotard: https://it.wikipedia.org/wiki/Jean-Fran%C3%A7ois_Lyotard
 Jean-Paul Sartre: https://en.wikipedia.org/wiki/Jean-Paul_Sartre
 Karl Popper: https://en.wikipedia.org/wiki/Karl_Popper
 L'esistenzialismo e un umanismo: https://en.wikipedia.org/wiki/Existentialism_Is_a_Humanism
@@ -488,6 +519,7 @@ David Lynch: https://en.wikipedia.org/wiki/David_Lynch
 Federico Fellini: https://en.wikipedia.org/wiki/Federico_Fellini
 Gabriele Muccino: https://en.wikipedia.org/wiki/Gabriele_Muccino
 Hamlet (1996 film): https://en.wikipedia.org/wiki/Hamlet_(1996_film)
+Jim Jarmusch: https://en.wikipedia.org/wiki/Jim_Jarmusch
 John Carpenter: https://en.wikipedia.org/wiki/John_Carpenter
 La finestra sul cortile: https://en.wikipedia.org/wiki/Rear_Window
 L' armata Brancaleone: https://it.wikipedia.org/wiki/L%27armata_Brancaleone
@@ -498,14 +530,18 @@ Lifeboat (1944): https://en.wikipedia.org/wiki/Lifeboat_(1944_film)
 Luchino Visconti: https://en.wikipedia.org/wiki/Luchino_Visconti
 Michelangelo Antonioni: https://en.wikipedia.org/wiki/Michelangelo_Antonioni
 Monty Python: https://it.wikipedia.org/wiki/Monty_Python
+Nam June Paik: https://en.wikipedia.org/wiki/Nam_June_Paik
 Orson Welles: https://en.wikipedia.org/wiki/Orson_Welles
 Paolo Sorrentino: https://en.wikipedia.org/wiki/Paolo_Sorrentino
 Prova d'orchestra: https://it.wikipedia.org/wiki/Prova_d'orchestra
+Roberto Benigni: https://en.wikipedia.org/wiki/Roberto_Benigni
 Roman Polanski: https://en.wikipedia.org/wiki/Roman_Pola%C5%84ski
 Rope (1948): https://en.wikipedia.org/wiki/Rope_(film)
 Stanley Kubrick: https://en.wikipedia.org/wiki/Stanley_Kubrick
+Takeshi Kitano: https://en.wikipedia.org/wiki/Takeshi_Kitano
 Terry Gilliam: https://it.wikipedia.org/wiki/Terry_Gilliam
 Wes Anderson: https://en.wikipedia.org/wiki/Wes_Anderson
+
 
 CULTURE & SOCIETY [[culture]]
 
@@ -516,12 +552,15 @@ Digital nomad: https://en.wikipedia.org/wiki/Digital_nomad
 Hic sunt leones: https://it.wikipedia.org/wiki/Hic_sunt_leones
 Hyperphantasia: https://en.wikipedia.org/wiki/Hyperphantasia
 Ikebana: https://en.wikipedia.org/wiki/Ikebana
+Kuai Kuai culture: https://en.wikipedia.org/wiki/Kuai_Kuai_culture
 Mamma Ebe: https://en.wikipedia.org/wiki/Mamma_Ebe
+Pietra di Londra: https://it.wikipedia.org/wiki/Pietra_di_Londra
 Prigioni (Piranesi): https://en.wikipedia.org/wiki/Imaginary_Prisons
 Sutor, ne ultra crepidam!: https://en.wikipedia.org/wiki/Ne_sutor_ultra_crepidam
 Testa di moro (vaso): https://en.wikipedia.org/wiki/Testa_di_moro
 Stenografia: https://en.wikipedia.org/wiki/Shorthand
 Mar Bianco: https://it.wikipedia.org/wiki/Mar_Bianco
+
 
 ECONOMICS [[economics]]
 

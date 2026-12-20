@@ -264,3 +264,14 @@ main { max-width: var(--max-width); margin: 0 auto; padding: 1.5rem 1.25rem 4rem
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }
 }
+
+/* ---- add-link form ---------------------------------------------------- */
+.add-form, .add-token { display: flex; flex-direction: column; gap: 0.5rem; }
+.add-form { max-width: 34rem; }
+.add-form [hidden] { display: none; }
+.add-form input, .add-form select, .add-form button {
+  font: inherit; color: inherit; background: transparent;
+  border: 1px solid currentColor; border-radius: 4px; padding: 0.55rem 0.7rem;
+}
+.add-form button { cursor: pointer; align-self: flex-start; }
+.add-form button:disabled { opacity: 0.5; cursor: wait; }

@@ -76,6 +76,25 @@ docs/                       generated output — what GitHub Pages serves
 
 ## Editing the archive
 
+The source is `Source material/Zettelkasten.md` in the private Obsidian vault.
+Either edit it in Obsidian, or use the **Add** page of the website, which writes
+the line into that same file. `content/archive.md` is only a fallback snapshot.
+
+### One-time setup
+
+Create two [fine-grained tokens](https://github.com/settings/personal-access-tokens/new):
+
+| Token | Repositories | Permissions | Where it goes |
+|---|---|---|---|
+| Build | `Obsidian-alter-ego` | Contents: read | this repo, Settings → Secrets and variables → Actions, secret `VAULT_TOKEN` |
+| Add page | `Obsidian-alter-ego`, `knowledge-archive` | Contents: read and write, Actions: read and write | pasted once into the Add page on each device |
+
+The Add-page token can change anything in both repositories and is kept in the
+browser's local storage, so use it only on your own devices.
+
+The site checks the vault about every 30 minutes (GitHub may run it later than
+that); links added from the Add page trigger a rebuild immediately.
+
 Keep using the same format you already have:
 
 ```
@@ -90,8 +109,8 @@ Another article: https://it.wikipedia.org/wiki/Un_Altro_Articolo
 - Order in the file = display order on the site (and drives the previous
   category / next category links and the catalog numbers).
 
-Commit the change and push. GitHub Actions rebuilds the site and redeploys
-automatically — you never touch `docs/` by hand.
+Once Obsidian has pushed the vault, GitHub Actions rebuilds and redeploys the
+site automatically — you never touch `docs/` by hand.
 
 ## Running it yourself
 
@@ -129,7 +148,7 @@ python -m http.server --directory docs 8000
    after each run, so your local copy and GitHub stay in sync — just `git
    pull` before your next local build.
 
-No other setup, no secrets, no backend.
+No backend. The only secret is `VAULT_TOKEN` (see *One-time setup*).
 
 ## Design notes
 
