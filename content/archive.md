@@ -20,7 +20,7 @@ Castel Sant'Angelo: https://en.wikipedia.org/wiki/Castel_Sant%27Angelo
 Cattedrale di Notre-Dame: https://en.wikipedia.org/wiki/Notre-Dame_de_Paris
 Cattedrale di Santa Maria del Fiore: https://en.wikipedia.org/wiki/Florence_Cathedral
 César Manrique: https://en.wikipedia.org/wiki/C%C3%A9sar_Manrique
-Chiesa di Brou: https://en.wikipedia.org/wiki/Monastery_of_Brou
+Chiesa di Brou: https://en.wikipedia.org/wiki/Royal_Monastery_of_Brou
 Chiesa di Sant'Agnese in Agone: https://en.wikipedia.org/wiki/Sant%27Agnese_in_Agone
 Christo and Jeanne-Claude: https://en.wikipedia.org/wiki/Christo_and_Jeanne-Claude
 Chrysler Building: https://en.wikipedia.org/wiki/Chrysler_Building
@@ -32,7 +32,7 @@ Dome of the Rock: https://en.wikipedia.org/wiki/Dome_of_the_Rock
 Domus Aurea: https://en.wikipedia.org/wiki/Domus_Aurea
 Duomo di Milano: https://en.wikipedia.org/wiki/Milan_Cathedral
 Eames House: https://en.wikipedia.org/wiki/Eames_House
-Ed-Deir, Petra: https://en.wikipedia.org/wiki/Al-Deir
+Ed-Deir, Petra: https://en.wikipedia.org/wiki/Ed-Deir,_Petra
 Eero Saarinen: https://en.wikipedia.org/wiki/Eero_Saarinen
 Einstein Tower: https://en.wikipedia.org/wiki/Einstein_Tower
 Elbphilharmonie: https://it.wikipedia.org/wiki/Elbphilharmonie
@@ -55,9 +55,9 @@ Kowloon Walled City: https://en.wikipedia.org/wiki/Kowloon_Walled_City
 Jacques Herzog: https://en.wikipedia.org/wiki/Jacques_Herzog
 La Defence: https://en.wikipedia.org/wiki/La_D%C3%A9fense
 Leighton House: https://en.wikipedia.org/wiki/Leighton_House
-Lion Gate: https://en.wikipedia.org/wiki/Lion_Gate,_Mycenae
+Lion Gate: https://en.wikipedia.org/wiki/Lion_Gate
 Louis Vuitton Foundation: https://en.wikipedia.org/wiki/Louis_Vuitton_Foundation
-Massimiliano Locatelli: https://en.wikipedia.org/wiki/Massimiliano_Locatelli
+Massimiliano Locatelli: https://it.wikipedia.org/wiki/Massimiliano_Locatelli
 Mausoleo di Santa Costanza: https://en.wikipedia.org/wiki/Santa_Costanza
 Mausoleo di Teodorico: https://en.wikipedia.org/wiki/Mausoleum_of_Theodoric
 Metropolitan Museum of Art: https://en.wikipedia.org/wiki/Metropolitan_Museum_of_Art
@@ -70,7 +70,7 @@ Muqarnas: https://en.wikipedia.org/wiki/Muqarnas
 Munich Residenz: https://en.wikipedia.org/wiki/Munich_Residenz
 Norman Foster: https://en.wikipedia.org/wiki/Norman_Foster,_Baron_Foster_of_Thames_Bank
 Obelischi di Roma: https://en.wikipedia.org/wiki/Obelisks_of_Rome
-Pagoda of Fogong Temple: https://en.wikipedia.org/wiki/Fogong_Temple_Wooden_Pagoda
+Pagoda of Fogong Temple: https://en.wikipedia.org/wiki/Pagoda_of_Fogong_Temple
 Palladianesimo: https://en.wikipedia.org/wiki/Palladian_architecture
 Palazzo Contarini del Bovolo: https://en.wikipedia.org/wiki/Palazzo_Contarini_del_Bovolo
 Palazzo dei Diamanti: https://en.wikipedia.org/wiki/Palazzo_dei_Diamanti
@@ -154,7 +154,7 @@ Marina Abramovic: https://en.wikipedia.org/wiki/Marina_Abramovi%C4%87
 Merda d'artista: https://en.wikipedia.org/wiki/Artist%27s_Shit
 Michelangelo Buonarroti: https://en.wikipedia.org/wiki/Michelangelo
 Monaco in riva al mare: https://en.wikipedia.org/wiki/The_Monk_by_the_Sea
-Necropoli della Banditaccia: https://en.wikipedia.org/wiki/Banditaccia_necropolis
+Necropoli della Banditaccia: https://en.wikipedia.org/wiki/Cerveteri
 Paul Signac: https://en.wikipedia.org/wiki/Paul_Signac
 Presentazione della Vergine al Tempio (Tintoretto): https://en.wikipedia.org/wiki/Presentation_of_the_Virgin_(Tintoretto)
 Raffaello Sanzio: https://en.wikipedia.org/wiki/Raphael
@@ -218,7 +218,7 @@ Yuja Wang: https://en.wikipedia.org/wiki/Yuja_Wang
 
 COMPUTER SCIENCE, ELECTRONICS AND TECHNOLOGIES [[computer science]], [[electronics]]
 
-Aberration-corrected transmission electron microscopy: https://en.wikipedia.org/wiki/Aberration-corrected_electron_microscope
+Aberration-corrected transmission electron microscopy: https://en.wikipedia.org/wiki/Aberration-corrected_transmission_electron_microscopy
 Active-pixel sensor: https://en.wikipedia.org/wiki/Active-pixel_sensor
 Algoritmo Lempel-Ziv-Markov: https://en.wikipediaorgwikiLempel%E2%80%93Ziv%E2%80%93Markov_chain_algorithm
 Assembly language: https://en.wikipedia.org/wiki/Assembly_language
@@ -347,7 +347,7 @@ HISTORY [[history]]
 
 Alexei Stakhanov: https://en.wikipedia.org/wiki/Alexei_Stakhanov
 AlphaBay: https://en.wikipedia.org/wiki/AlphaBay
-Attentato a Giovanni Paolo II: https://en.wikipedia.org/wiki/Assassination_attempt_on_Pope_John_Paul_II
+Attentato a Giovanni Paolo II: https://en.wikipedia.org/wiki/Attempted_assassination_of_Pope_John_Paul_II
 Attentato alla metropolitana di Tokyo: https://en.wikipedia.org/wiki/Tokyo_subway_sarin_attack
 Assedio di Waco: https://en.wikipedia.org/wiki/Waco_siege
 Bartolomeo Colleoni: https://en.wikipedia.org/wiki/Bartolomeo_Colleoni
@@ -360,7 +360,7 @@ Maurizio Cocciolone: https://en.wikipedia.org/wiki/Maurizio_Cocciolone
 Fronte Polisario: https://en.wikipedia.org/wiki/Polisario_Front
 Giacomo Matteotti: https://en.wikipedia.org/wiki/Giacomo_Matteotti
 Giangiacomo Feltrinelli: https://en.wikipedia.org/wiki/Giangiacomo_Feltrinelli
-Governo dei Nove: https://en.wikipedia.org/wiki/Government_of_the_Nine
+Governo dei Nove: https://it.wikipedia.org/wiki/Governo_dei_Nove
 Gulag: https://en.wikipedia.org/wiki/Gulag
 Guerra del Golfo: https://en.wikipedia.org/wiki/Gulf_War
 Hermann Goring: https://en.wikipedia.org/wiki/Hermann_G%C3%B6ring
@@ -380,7 +380,7 @@ Monte del Tempio: https://en.wikipedia.org/wiki/Temple_Mount
 Monte Ortigara: https://en.wikipedia.org/wiki/Monte_Ortigara
 Nazi human experimentation: https://en.wikipedia.org/wiki/Nazi_human_experimentation
 O. J. Simpson: https://en.wikipedia.org/wiki/O._J._Simpson
-Oche del Campidoglio: https://en.wikipedia.org/wiki/Capitoline_Geese
+Oche del Campidoglio: https://it.wikipedia.org/wiki/Oche_del_Campidoglio
 Operazione Barbarossa: https://en.wikipedia.org/wiki/Operation_Barbarossa
 Operazione Entebbe: https://en.wikipedia.org/wiki/Entebbe_raid
 Operazione Epsilon: https://en.wikipedia.org/wiki/Operation_Epsilon
@@ -396,7 +396,7 @@ Rudolf Hoss: https://en.wikipedia.org/wiki/Rudolf_H%C3%B6%C3%9F
 Sadiq Khan: https://en.wikipedia.org/wiki/Sadiq_Khan
 Sandinismo: https://en.wikipedia.org/wiki/Sandinismo
 Sette colli di Roma: https://en.wikipedia.org/wiki/Seven_hills_of_Rome
-Smolensk air disaster: https://en.wikipedia.org/wiki/2010_Smolensk_air_disaster
+Smolensk air disaster: https://en.wikipedia.org/wiki/Smolensk_air_disaster
 Solidarnosc: https://en.wikipedia.org/wiki/Solidarity_(Polish_trade_union)
 Statue parlanti di Roma: https://en.wikipedia.org/wiki/Talking_statues_of_Rome
 Strage di Bologna: https://en.wikipedia.org/wiki/Bologna_massacre
@@ -438,13 +438,13 @@ RELIGION [[religion]]
 Amish: https://en.wikipedia.org/wiki/Amish
 Arianna (mitologia): https://en.wikipedia.org/wiki/Ariadne
 Ascetismo: https://en.wikipedia.org/wiki/Asceticism
-Barlaam e Iosafat: https://en.wikipedia.org/wiki/Barlaam_and_Iosaphat
+Barlaam e Iosafat: https://en.wikipedia.org/wiki/Barlaam_and_Josaphat
 Cholent: https://en.wikipedia.org/wiki/Cholent
 Copti: https://en.wikipedia.org/wiki/Copts
 Dalai Lama: https://en.wikipedia.org/wiki/Dalai_Lama
 David Koresh: https://en.wikipedia.org/wiki/David_Koresh
 Ebraismo ortodosso: https://en.wikipedia.org/wiki/Orthodox_Judaism
-Femmina accabadora: https://en.wikipedia.org/wiki/Accabadora
+Femmina accabadora: https://it.wikipedia.org/wiki/Femmina_accabadora
 Georg Ganswein: https://en.wikipedia.org/wiki/Georg_G%C3%A4nswein
 Jurate e Kastytis: https://en.wikipedia.org/wiki/J%C5%ABrat%C4%97_and_Kastytis
 Martino di Tours: https://en.wikipedia.org/wiki/Martin_of_Tours
@@ -480,7 +480,7 @@ Emilio o dell'educazione: https://en.wikipedia.org/wiki/Emile,_or_On_Education
 Faust (Goethe): https://en.wikipedia.org/wiki/Faust_(Goethe)
 Fu Mattia Pascal: https://it.wikipedia.org/wiki/Il_fu_Mattia_Pascal
 Gertrude Stein: https://it.wikipedia.org/wiki/Gertrude_Stein
-Gian Antonio Cibotto: https://en.wikipedia.org/wiki/Gian_Antonio_Cibotto
+Gian Antonio Cibotto: https://it.wikipedia.org/wiki/Gian_Antonio_Cibotto
 Haruki Murakami: https://en.wikipedia.org/wiki/Haruki_Murakami
 Henry Miller: https://it.wikipedia.org/wiki/Henry_Miller
 Hermann Hesse: https://en.wikipedia.org/wiki/Hermann_Hesse
@@ -546,7 +546,7 @@ Wes Anderson: https://en.wikipedia.org/wiki/Wes_Anderson
 CULTURE & SOCIETY [[culture]]
 
 Belzebù: https://it.wikipedia.org/wiki/Belzeb%C3%B9
-Colombe d'Or: https://en.wikipedia.org/wiki/Colombe_d%27Or
+Colombe d'Or: https://en.wikipedia.org/wiki/La_Colombe_d%27Or
 Combustione umana spontanea: https://en.wikipedia.org/wiki/Spontaneous_human_combustion
 Digital nomad: https://en.wikipedia.org/wiki/Digital_nomad
 Hic sunt leones: https://it.wikipedia.org/wiki/Hic_sunt_leones
@@ -556,8 +556,8 @@ Kuai Kuai culture: https://en.wikipedia.org/wiki/Kuai_Kuai_culture
 Mamma Ebe: https://en.wikipedia.org/wiki/Mamma_Ebe
 Pietra di Londra: https://it.wikipedia.org/wiki/Pietra_di_Londra
 Prigioni (Piranesi): https://en.wikipedia.org/wiki/Imaginary_Prisons
-Sutor, ne ultra crepidam!: https://en.wikipedia.org/wiki/Ne_sutor_ultra_crepidam
-Testa di moro (vaso): https://en.wikipedia.org/wiki/Testa_di_moro
+Sutor, ne ultra crepidam!: https://en.wikipedia.org/wiki/Ne_supra_crepidam
+Testa di moro (vaso): https://it.wikipedia.org/wiki/Testa_di_moro_(vaso)
 Stenografia: https://en.wikipedia.org/wiki/Shorthand
 Mar Bianco: https://it.wikipedia.org/wiki/Mar_Bianco
 
