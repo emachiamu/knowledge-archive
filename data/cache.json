@@ -49,6 +49,16 @@
     "title": "Aage Bohr",
     "wiki_url": "https://en.wikipedia.org/wiki/Aage_Bohr"
   },
+  "https://en.wikipedia.org/wiki/Aaron_Copland": {
+    "extract": "Aaron Copland was an American composer, critic, writer, teacher, pianist, and conductor of his own and other American music. Copland was referred to by his peers and critics as the \"Dean of American Music\". The open, slowly changing harmonies in much of his music are typical of what many consider the sound of American music, evoking the vast American landscape and pioneer spirit. He is best known for the works he wrote in the 1930s and 1940s in a deliberately accessible style often referred to as \"populist\" and which he called his \"vernacular\" style. Works in this vein include the ballets Appalachian Spring, Billy the Kid and Rodeo, his Fanfare for the Common Man and Third Symphony. In addition to his ballets and orchestral works, he produced music in many other genres, including chamber music, vocal works, opera, and film scores.",
+    "fetched_at": "2026-12-20T15:10:38.319608+00:00",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Aaron_Copland_1970.JPG/330px-Aaron_Copland_1970.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_height": 435,
+    "image_width": 330,
+    "lang": "en",
+    "title": "Aaron Copland",
+    "wiki_url": "https://en.wikipedia.org/wiki/Aaron_Copland"
+  },
   "https://en.wikipedia.org/wiki/Aberration-corrected%20transmission%20electron%20microscopy": {
     "extract": "Aberration-corrected transmission electron microscopy (AC-TEM) is the general term for using electron microscopes where electro optical components are introduced to reduce the aberrations that would otherwise reduce the resolution of images. Historically electron microscopes had quite severe aberrations, and until about the start of the 21st century the resolution was quite limited, at best able to image the atomic structure of materials so long as the atoms were far enough apart. Theoretical methods of correcting the aberrations existed for some time, but could not be implemented in practice. Around the turn of the century the electron optical components were coupled with computer control of the lenses and their alignment; this was the breakthrough which led to significant improvements both in resolution and the clarity of the images. As of 2024 correction of geometric aberrations is standard in many commercial electron microscopes. They are extensively used in many different areas of science.",
     "fetched_at": "2026-07-26T13:14:05.765219+00:00",
@@ -139,6 +149,26 @@
     "title": "Alcestis",
     "wiki_url": "https://en.wikipedia.org/wiki/Alcestis"
   },
+  "https://en.wikipedia.org/wiki/Alcestis_(Euripides)": {
+    "extract": "In Greek mythology, Alcestis or Alceste, also called Eriboea, was a princess of Iolcus known for her love of her husband. Her life story was described by Pseudo-Apollodorus in his Bibliotheca, and a version of her death and return from the dead was also popularized by Euripides' tragedy Alcestis.",
+    "fetched_at": "2026-12-20T15:12:03.453807+00:00",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Affreschi_romani_-_pompei_-_alcesti_e_admeto.JPG/330px-Affreschi_romani_-_pompei_-_alcesti_e_admeto.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_height": 440,
+    "image_width": 330,
+    "lang": "en",
+    "title": "Alcestis",
+    "wiki_url": "https://en.wikipedia.org/wiki/Alcestis"
+  },
+  "https://en.wikipedia.org/wiki/Aldo_Rossi": {
+    "extract": "Aldo Rossi was an Italian architect and designer who was recognised internationally for his contributions to architecture, academia, architectural theory, as well as furniture and product design. Rossi was one of the leading proponents of the postmodern movement. He was the first Italian recipient of the Pritzker Prize for architecture.",
+    "fetched_at": "2026-12-20T15:09:28.759032+00:00",
+    "image": "https://upload.wikimedia.org/wikipedia/en/1/1e/Aldo_Rossi_1986-87.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "image_height": 238,
+    "image_width": 200,
+    "lang": "en",
+    "title": "Aldo Rossi",
+    "wiki_url": "https://en.wikipedia.org/wiki/Aldo_Rossi"
+  },
   "https://en.wikipedia.org/wiki/Alessandro_Antonelli": {
     "extract": "Alessandro Antonelli was an Italian architect of the 19th century. He was the most prominent Neoclassical 19th-century architect in Piedmont, with a long and prolific career that included designs for houses, churches and major urban planning schemes. His most famous works are the Mole Antonelliana in Turin, one of the tallest masonry structures ever erected, and both the Novara Cathedral and the Basilica of San Gaudenzio in Novara.",
     "fetched_at": "2026-07-26T11:48:50.266850+00:00",
@@ -169,6 +199,16 @@
     "title": "Alexei Stakhanov",
     "wiki_url": "https://en.wikipedia.org/wiki/Alexei_Stakhanov"
   },
+  "https://en.wikipedia.org/wiki/Alfred_Brendel": {
+    "extract": "Alfred Brendel was a Czech-born Austrian classical pianist, poet, author, composer and lecturer, based in London. He is noted for his performances of music by Ludwig van Beethoven, Franz Schubert, and Franz Liszt. He made three recordings of Beethoven's 32 piano sonatas and was the first pianist to record Beethoven's complete works for solo piano.",
+    "fetched_at": "2026-12-20T15:10:39.041228+00:00",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Alfredbrendel.jpg/330px-Alfredbrendel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_height": 497,
+    "image_width": 330,
+    "lang": "en",
+    "title": "Alfred Brendel",
+    "wiki_url": "https://en.wikipedia.org/wiki/Alfred_Brendel"
+  },
   "https://en.wikipedia.org/wiki/Alfred_Hitchcock": {
     "extract": "Sir Alfred Joseph Hitchcock was an English filmmaker. He is widely regarded as one of the greatest and most influential figures in the history of cinema. In a career spanning six decades, he directed over 50 feature films, many of which are still widely watched and studied today. Known as the \"Master of Suspense\", Hitchcock became as well known as any of his actors thanks to his many interviews, his cameo appearances in most of his films, and his hosting and producing the television anthology Alfred Hitchcock Presents (1955–65). Among other accolades, his films garnered 46 Academy Award nominations, including six wins, although he never won the award for Best Director, despite five nominations.",
     "fetched_at": "2026-07-26T11:04:10.801743+00:00",
@@ -178,6 +218,16 @@
     "lang": "en",
     "title": "Alfred Hitchcock",
     "wiki_url": "https://en.wikipedia.org/wiki/Alfred_Hitchcock"
+  },
+  "https://en.wikipedia.org/wiki/AlphaBay": {
+    "extract": "AlphaBay was a darknet market operating at different times between September 2014 and February 2023. At times, it was both an onion service on the Tor network and an I2P node on I2P. After it was shut down in July 2017 following law enforcement action in the United States, Canada, and Thailand as part of Operation Bayonet, it was relaunched in August 2021 by the self-described co-founder and security administrator DeSnake. The alleged original founder, Alexandre Cazes, a Canadian citizen born on 19 October 1991, was found dead in his cell in Thailand several days after his arrest, with police suspecting suicide.",
+    "fetched_at": "2026-12-20T15:11:00.962212+00:00",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Alphabaylogin.png/330px-Alphabaylogin.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_height": 164,
+    "image_width": 330,
+    "lang": "en",
+    "title": "AlphaBay",
+    "wiki_url": "https://en.wikipedia.org/wiki/AlphaBay"
   },
   "https://en.wikipedia.org/wiki/Amedeo_Modigliani": {
     "extract": "Amedeo Clemente Modigliani was an Italian painter and sculptor of the École de Paris who worked mainly in France. He is known for portraits and nudes in a modern style characterised by a surreal elongation of faces, necks, and figures — works that were not received well during his lifetime, but later became much sought after. Modigliani was born and spent his youth in Italy, where he studied the art of antiquity and the Renaissance. In 1906, he moved to Paris, where he came into contact with such artists as Pablo Picasso and Constantin Brâncuși. By 1912, Modigliani was exhibiting highly stylised sculptures with Cubists of the Section d'Or group at the Salon d'Automne.",
@@ -338,6 +388,16 @@
     "lang": "en",
     "title": "Artist's Shit",
     "wiki_url": "https://en.wikipedia.org/wiki/Artist's_Shit"
+  },
+  "https://en.wikipedia.org/wiki/Artur_Schnabel": {
+    "extract": "Artur Schnabel was an Austrian-born classical pianist, composer and pedagogue. Schnabel was known for his intellectual seriousness as a musician, avoiding pure technical bravura. Among the 20th century's most respected and important pianists, his playing displayed marked vitality, profundity and spirituality in the Austro-German classics, particularly the works of Beethoven, Schubert and Mozart.",
+    "fetched_at": "2026-12-20T15:10:39.736390+00:00",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/ArturSchnabel.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "image_height": 314,
+    "image_width": 234,
+    "lang": "en",
+    "title": "Artur Schnabel",
+    "wiki_url": "https://en.wikipedia.org/wiki/Artur_Schnabel"
   },
   "https://en.wikipedia.org/wiki/Arturo_Toscanini": {
     "extract": "Arturo Toscanini was an Italian conductor. One of the most acclaimed and influential musicians of the late 19th and early 20th century, Toscanini was renowned for his intensity, his perfectionism, his ear for orchestral detail and sonority, and his eidetic memory. He was at various times the music director of La Scala in Milan and the New York Philharmonic. Later in his career, he was appointed the first music director of the NBC Symphony Orchestra (1937–1954), and this led to his becoming a household name, especially in the United States, through his radio and television broadcasts and many recordings of the operatic and symphonic repertoire.",
@@ -719,10 +779,30 @@
     "title": "Cardiff Castle",
     "wiki_url": "https://en.wikipedia.org/wiki/Cardiff_Castle"
   },
+  "https://en.wikipedia.org/wiki/Carl_Czerny": {
+    "extract": "Carl Czerny was an Austrian composer, music educator, and pianist of Czech origin. His music spanned the late Classical and early Romantic eras. His vast musical production amounted to over a thousand works and his books of studies for the piano are still widely used in piano teaching. He was one of Ludwig van Beethoven's best-known pupils and would later become one of the main teachers of Franz Liszt.",
+    "fetched_at": "2026-12-20T15:10:40.555343+00:00",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Czerny_2_part.jpg/330px-Czerny_2_part.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_height": 382,
+    "image_width": 330,
+    "lang": "en",
+    "title": "Carl Czerny",
+    "wiki_url": "https://en.wikipedia.org/wiki/Carl_Czerny"
+  },
   "https://en.wikipedia.org/wiki/Carlo_Ratti": {
     "extract": "Carlo Ratti is an Italian architect, engineer, inventor and author. He is a professor of the practice at the Massachusetts Institute of Technology where he directs the MIT Senseable City Lab. Ratti is also a founding partner of CRA-Carlo Ratti Associati, an international design and innovation firm with locations in Turin, New York and London.",
     "fetched_at": "2026-07-26T11:47:01.061348+00:00",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Carlo_Ratti_%283330956571%29.jpg/330px-Carlo_Ratti_%283330956571%29.jpg",
+    "image_height": 219,
+    "image_width": 330,
+    "lang": "en",
+    "title": "Carlo Ratti",
+    "wiki_url": "https://en.wikipedia.org/wiki/Carlo_Ratti"
+  },
+  "https://en.wikipedia.org/wiki/Carlo_Ratti_(architect)": {
+    "extract": "Carlo Ratti is an Italian architect, engineer, inventor and author. He is a Professor of the Practice at the Massachusetts Institute of Technology where he directs the MIT Senseable City Lab. Ratti is also a founding partner of CRA-Carlo Ratti Associati, an international design and innovation firm with locations in Turin, New York and London.",
+    "fetched_at": "2026-12-20T15:09:29.724149+00:00",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Carlo_Ratti_%283330956571%29.jpg/330px-Carlo_Ratti_%283330956571%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "image_height": 219,
     "image_width": 330,
     "lang": "en",
@@ -858,6 +938,16 @@
     "lang": "en",
     "title": "Chrysler Building",
     "wiki_url": "https://en.wikipedia.org/wiki/Chrysler_Building"
+  },
+  "https://en.wikipedia.org/wiki/Claire_Bishop": {
+    "extract": "Claire Bishop is a British art historian, critic, and Presidential Professor of Art History at CUNY Graduate Center, New York where she has taught since September 2008. Bishop is known as one of the central theorists of participation in visual art and performance. Her 2004 essay titled “Antagonism and Relational Aesthetics,” which was published in October, remains an influential critique of relational aesthetics. Bishop's books have been translated into twenty languages and she is a frequent contributor to the magazine Artforum and the journal October.",
+    "fetched_at": "2026-12-20T15:11:40.716888+00:00",
+    "image": null,
+    "image_height": null,
+    "image_width": null,
+    "lang": "en",
+    "title": "Claire Bishop",
+    "wiki_url": "https://en.wikipedia.org/wiki/Claire_Bishop"
   },
   "https://en.wikipedia.org/wiki/Coalescence_(physics)": {
     "extract": "Coalescence is the process by which two or more droplets, bubbles, or particles merge during contact to form a single daughter droplet, bubble, or particle. Coalescence manifests itself from a microscopic scale in meteorology to a macroscopic scale in astrophysics. For example, it is seen in the formation of raindrops as well as planetary and star formation.",
@@ -1019,6 +1109,16 @@
     "title": "David Smith (sculptor)",
     "wiki_url": "https://en.wikipedia.org/wiki/David_Smith_(sculptor)"
   },
+  "https://en.wikipedia.org/wiki/Di%C3%A9b%C3%A9do_Francis_K%C3%A9r%C3%A9": {
+    "extract": "Diébédo Francis Kéré is a Burkinabé-German architect, recognized for creating innovative works that are often sustainable and collaborative in nature. In 2022, he became the first native African to receive the Pritzker Architecture Prize. Educated at Technische Universität Berlin, he has lived in Berlin since 1985. Parallel to his studies, he established the Kéré Foundation, and in 2005 he founded Kéré Architecture. His architectural practice has been recognized internationally with awards including the Aga Khan Award for Architecture (2004) for his first building, the Gando Primary School in Burkina Faso, and the Global Holcim Award for Sustainable Construction.",
+    "fetched_at": "2026-12-20T15:09:39.999099+00:00",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Francis_Kere%2C_2019_%28cropped%29.jpg/330px-Francis_Kere%2C_2019_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_height": 449,
+    "image_width": 330,
+    "lang": "en",
+    "title": "Diébédo Francis Kéré",
+    "wiki_url": "https://en.wikipedia.org/wiki/Di%C3%A9b%C3%A9do_Francis_K%C3%A9r%C3%A9"
+  },
   "https://en.wikipedia.org/wiki/Digital_nomad": {
     "extract": "A digital nomad is a person who travels freely while working remotely using information and communications technology such as the Internet. Such people generally have minimal material possessions and work remotely in temporary housing, internet cafés, public libraries, co-working spaces, or recreational vehicles, using Wi-Fi or mobile hotspots to access the Internet.",
     "fetched_at": "2026-07-26T11:17:23.359059+00:00",
@@ -1028,6 +1128,16 @@
     "lang": "en",
     "title": "Digital nomad",
     "wiki_url": "https://en.wikipedia.org/wiki/Digital_nomad"
+  },
+  "https://en.wikipedia.org/wiki/Dmitri_Shostakovich": {
+    "extract": "Dmitri Dmitriyevich Shostakovich was a Soviet-era Russian composer and pianist who became internationally known after the premiere of his First Symphony in 1926 and thereafter was regarded as a major composer.",
+    "fetched_at": "2026-12-20T15:10:41.382198+00:00",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/%D0%9A%D0%BE%D0%BC%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80_%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B9_%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B5%D0%B2%D0%B8%D1%87_%D0%A8%D0%BE%D1%81%D1%82%D0%B0%D0%BA%D0%BE%D0%B2%D0%B8%D1%87.jpg/330px-%D0%9A%D0%BE%D0%BC%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80_%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B9_%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B5%D0%B2%D0%B8%D1%87_%D0%A8%D0%BE%D1%81%D1%82%D0%B0%D0%BA%D0%BE%D0%B2%D0%B8%D1%87.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_height": 460,
+    "image_width": 330,
+    "lang": "en",
+    "title": "Dmitri Shostakovich",
+    "wiki_url": "https://en.wikipedia.org/wiki/Dmitri_Shostakovich"
   },
   "https://en.wikipedia.org/wiki/Doge%27s_Palace": {
     "extract": "The Doge's Palace is a palace built in Venetian Gothic style, and one of the main landmarks of the city of Venice in northern Italy. The palace included government offices, a jail, and the residence of the Doge of Venice, the elected authority of the former Republic of Venice. It was originally built in 810, rebuilt in 1340 and extended and modified in the following centuries. It became a museum in 1923 and is one of 11 museums run by the Fondazione Musei Civici di Venezia.",
@@ -1138,6 +1248,16 @@
     "lang": "en",
     "title": "Edoardo Amaldi",
     "wiki_url": "https://en.wikipedia.org/wiki/Edoardo_Amaldi"
+  },
+  "https://en.wikipedia.org/wiki/Eero_Saarinen": {
+    "extract": "Eero Saarinen was a Finnish-American architect and industrial designer. Saarinen's work includes the General Motors Technical Center, the Dulles International Airport Main Terminal, the TWA Flight Center at John F. Kennedy International Airport, the Vivian Beaumont Theater at Lincoln Center, the Gateway Arch, and the IBM Thomas J. Watson Research Center. During his career, Saarinen was elected a Fellow of the American Institute of Architects and served on the National Institute of Arts and Letters.",
+    "fetched_at": "2026-12-20T15:09:50.203714+00:00",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Eero-Saarinen_%28cropped%29.jpg/330px-Eero-Saarinen_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_height": 472,
+    "image_width": 330,
+    "lang": "en",
+    "title": "Eero Saarinen",
+    "wiki_url": "https://en.wikipedia.org/wiki/Eero_Saarinen"
   },
   "https://en.wikipedia.org/wiki/Einstein_Tower": {
     "extract": "The Einstein Tower is an astrophysical observatory in the Albert Einstein Science Park in Potsdam, Germany. The Tower was built by architect Erich Mendelsohn in 1924.",
@@ -1358,6 +1478,26 @@
     "lang": "en",
     "title": "Francesco Borromini",
     "wiki_url": "https://en.wikipedia.org/wiki/Francesco_Borromini"
+  },
+  "https://en.wikipedia.org/wiki/Franco_Berardi": {
+    "extract": "Franco \"Bifo\" Berardi is an Italian Marxist philosopher, theorist and activist in the autonomist tradition, whose work mainly focuses on the role of the media and information technology within post-industrial capitalism. Berardi has written over two dozen published books, as well as a number of essays and speeches.",
+    "fetched_at": "2026-12-20T15:11:41.437061+00:00",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/In_the_European_Night_Will_the_Union_Survive%3F_Franco_Berardi_%283x4_cropped%29.jpg/330px-In_the_European_Night_Will_the_Union_Survive%3F_Franco_Berardi_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_height": 441,
+    "image_width": 330,
+    "lang": "en",
+    "title": "Franco Berardi",
+    "wiki_url": "https://en.wikipedia.org/wiki/Franco_Berardi"
+  },
+  "https://en.wikipedia.org/wiki/Franco_Rasetti": {
+    "extract": "Franco Dino Rasetti was an Italian physicist, paleontologist and botanist. Together with Enrico Fermi, he discovered key processes leading to nuclear fission. Rasetti refused to work on the Manhattan Project on moral grounds.",
+    "fetched_at": "2026-12-20T15:11:00.142403+00:00",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Franco_Rasetti.jpg/330px-Franco_Rasetti.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_height": 453,
+    "image_width": 330,
+    "lang": "en",
+    "title": "Franco Rasetti",
+    "wiki_url": "https://en.wikipedia.org/wiki/Franco_Rasetti"
   },
   "https://en.wikipedia.org/wiki/Frank_Gehry": {
     "extract": "Frank Owen Gehry was a Canadian and American architect and designer known for his postmodern designs and use of unconventional forms and materials. A number of his buildings, including his private residence in Santa Monica, California, have become attractions. His most famous works include the Guggenheim Museum Bilbao in Spain, the Walt Disney Concert Hall in Los Angeles, and the Louis Vuitton Foundation in Paris. These buildings are characterized by their sculptural, often undulating exteriors and innovative use of materials such as titanium and stainless steel.",
@@ -1689,6 +1829,16 @@
     "title": "Henri Becquerel",
     "wiki_url": "https://en.wikipedia.org/wiki/Henri_Becquerel"
   },
+  "https://en.wikipedia.org/wiki/Herbert_von_Karajan": {
+    "extract": "Herbert von Karajan was an Austrian conductor. He was principal conductor of the Berlin Philharmonic for 34 years. While a member of the Nazi party, he debuted at the Salzburg Festival, with the Vienna Philharmonic, the Berlin Philharmonic, and during World War II he conducted at the Berlin State Opera. Generally regarded as one of the greatest conductors of the 20th century, he was a controversial but dominant figure in European classical music from the mid-1950s until his death. Part of the reason for this was the large number of recordings he made and their prominence during his lifetime. By one estimate, he sold 200 million records.",
+    "fetched_at": "2026-12-20T15:10:42.273455+00:00",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Herbert_Von_Karajan%2C_Fundo_Correio_da_Manh%C3%A3_-_2_%28cropped%29.tif/lossy-page1-330px-Herbert_Von_Karajan%2C_Fundo_Correio_da_Manh%C3%A3_-_2_%28cropped%29.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_height": 370,
+    "image_width": 330,
+    "lang": "en",
+    "title": "Herbert von Karajan",
+    "wiki_url": "https://en.wikipedia.org/wiki/Herbert_von_Karajan"
+  },
   "https://en.wikipedia.org/wiki/Hermann%20G%C3%B6ring": {
     "extract": "Hermann Wilhelm Göring was a German politician, aviator, military commander, and convicted war criminal. He was one of the most powerful figures in the Nazi Party, which controlled Germany from 1933 to 1945. He also served as Oberbefehlshaber der Luftwaffe, a position he held until the final days of the regime.",
     "fetched_at": "2026-07-26T13:07:53.826416+00:00",
@@ -1779,6 +1929,16 @@
     "title": "IBM",
     "wiki_url": "https://en.wikipedia.org/wiki/IBM"
   },
+  "https://en.wikipedia.org/wiki/Igor_Stravinsky": {
+    "extract": "Igor Fyodorovich Stravinsky was a Russian composer and conductor with French and American citizenship. He is widely considered one of the most important and influential composers of the 20th century and a pivotal figure in modernist music.",
+    "fetched_at": "2026-12-20T15:10:42.946424+00:00",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Igor_Stravinsky_LOC_32392u.jpg/330px-Igor_Stravinsky_LOC_32392u.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_height": 399,
+    "image_width": 330,
+    "lang": "en",
+    "title": "Igor Stravinsky",
+    "wiki_url": "https://en.wikipedia.org/wiki/Igor_Stravinsky"
+  },
   "https://en.wikipedia.org/wiki/Ikebana": {
     "extract": "Ikebana  is the Japanese art of flower arrangement. It is also known as kadō . The origin of ikebana can be traced back to the ancient Japanese custom of erecting evergreen trees and decorating them with flowers as Yorishiro to invite the gods.",
     "fetched_at": "2026-07-26T11:04:11.203028+00:00",
@@ -1818,6 +1978,16 @@
     "lang": "en",
     "title": "Isaac Asimov",
     "wiki_url": "https://en.wikipedia.org/wiki/Isaac_Asimov"
+  },
+  "https://en.wikipedia.org/wiki/Isamu_Noguchi": {
+    "extract": "Isamu Noguchi  was an American artist, furniture designer and landscape architect whose career spanned six decades from the 1920s. Known for his sculpture and public artworks, Noguchi also designed stage sets for various Martha Graham productions, Akari light sculptures, and furniture pieces, many of which are still manufactured and sold. His work is displayed at the Isamu Noguchi Foundation and Garden Museum in New York City as well as many other museums.",
+    "fetched_at": "2026-12-20T15:09:52.247730+00:00",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Isamu_Noguchi%2C_1983_%28cropped%29.jpg/330px-Isamu_Noguchi%2C_1983_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_height": 425,
+    "image_width": 330,
+    "lang": "en",
+    "title": "Isamu Noguchi",
+    "wiki_url": "https://en.wikipedia.org/wiki/Isamu_Noguchi"
   },
   "https://en.wikipedia.org/wiki/Isle_of_the_Dead_(painting)": {
     "extract": "Isle of the Dead is the best-known painting of Swiss Symbolist artist Arnold Böcklin (1827–1901). Prints were very popular in central Europe in the early 20th century—Vladimir Nabokov observed in his 1936 novel Despair that they could be \"found in every Berlin home\".",
@@ -1889,6 +2059,16 @@
     "title": "Jackson Pollock",
     "wiki_url": "https://en.wikipedia.org/wiki/Jackson_Pollock"
   },
+  "https://en.wikipedia.org/wiki/Jacques_Herzog": {
+    "extract": "Jacques Herzog is a Swiss architect and a founding partner along with Pierre de Meuron of the architectural firm Herzog & de Meuron. Herzog, along with de Meuron, has received the Pritzker Architecture Prize and the Royal Gold Medal, among numerous other awards.",
+    "fetched_at": "2026-12-20T15:09:53.039280+00:00",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Jacques_Herzog_2025.jpg/330px-Jacques_Herzog_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_height": 440,
+    "image_width": 330,
+    "lang": "en",
+    "title": "Jacques Herzog",
+    "wiki_url": "https://en.wikipedia.org/wiki/Jacques_Herzog"
+  },
   "https://en.wikipedia.org/wiki/Jan_Palach": {
     "extract": "Jan Palach was a Czech student of history and political economics at Charles University in Prague. His self-immolation in 1969 at the age of 20 was a political protest against the Warsaw Pact invasion of Czechoslovakia in 1968 which brought an end to the Prague Spring.",
     "fetched_at": "2026-07-26T11:53:16.872297+00:00",
@@ -1918,6 +2098,36 @@
     "lang": "en",
     "title": "Jean-Paul Sartre",
     "wiki_url": "https://en.wikipedia.org/wiki/Jean-Paul_Sartre"
+  },
+  "https://en.wikipedia.org/wiki/Jim_Jarmusch": {
+    "extract": "James Robert Jarmusch is an American filmmaker and musician.",
+    "fetched_at": "2026-12-20T15:12:22.832807+00:00",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Jim_Jarmusch-9078.jpg/330px-Jim_Jarmusch-9078.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_height": 330,
+    "image_width": 330,
+    "lang": "en",
+    "title": "Jim Jarmusch",
+    "wiki_url": "https://en.wikipedia.org/wiki/Jim_Jarmusch"
+  },
+  "https://en.wikipedia.org/wiki/Joe_Hisaishi": {
+    "extract": "Mamoru Fujisawa , known professionally as Joe Hisaishi , is a Japanese composer, musical director, conductor and pianist, known for over 100 film scores and solo albums dating back to 1981. Hisaishi's music has been known to explore and incorporate different genres, including minimalist, experimental electronic, Western classical, and Japanese classical. He has also worked as a music engraver and arranger.",
+    "fetched_at": "2026-12-20T15:10:43.710623+00:00",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Joe_Hisaishi_2011.jpg/330px-Joe_Hisaishi_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_height": 468,
+    "image_width": 330,
+    "lang": "en",
+    "title": "Joe Hisaishi",
+    "wiki_url": "https://en.wikipedia.org/wiki/Joe_Hisaishi"
+  },
+  "https://en.wikipedia.org/wiki/John_Cage": {
+    "extract": "John Milton Cage Jr. was an American composer, visual artist and music theorist. A pioneer of indeterminacy in music, electroacoustic music, and non-standard use of musical instruments, Cage was one of the leading figures of the post-war avant-garde. Critics have lauded him as one of the most influential composers of the 20th century. He was also instrumental in the development of modern dance, mostly through his association with choreographer Merce Cunningham, who was also Cage's romantic partner for most of their lives.",
+    "fetched_at": "2026-12-20T15:10:44.570441+00:00",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/John_Cage_%281988%29.jpg/330px-John_Cage_%281988%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_height": 440,
+    "image_width": 330,
+    "lang": "en",
+    "title": "John Cage",
+    "wiki_url": "https://en.wikipedia.org/wiki/John_Cage"
   },
   "https://en.wikipedia.org/wiki/John_Carpenter": {
     "extract": "John Howard Carpenter is an American filmmaker, composer, and actor. Most commonly associated with horror, action, and science fiction films of the 1970s and 1980s, he is generally recognized as a master of the horror genre. At the 2019 Cannes Film Festival, the French Directors' Guild gave him the Golden Coach Award and lauded him as \"a creative genius of raw, fantastic, and spectacular emotions\". On April 3, 2025, he received a star on the Hollywood Walk of Fame.",
@@ -1963,6 +2173,16 @@
     "extract": "Jupiter et Sémélé is a painting by the French Symbolist artist Gustave Moreau (1826–1898). It depicts a moment from the classical myth of the mortal woman Semele, mother of the god Dionysus, and her lover, Jupiter, the king of the gods. She was treacherously advised by the goddess Juno, Jupiter's wife, to ask him to appear to her in all his divine splendor. He obliged, but, in so doing, brought about her violent death by his divine thunder and lightning. The painting is a representation of \"divinized physical love\" and the overpowering experience that consumes Semele as the god appears in his supreme beauty which has been called \"quite simply the most sumptuous expression imaginable of an orgasm\".",
     "fetched_at": "2026-07-26T13:14:02.006729+00:00",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Jupiter_and_Semele_by_Gustave_Moreau.jpg/330px-Jupiter_and_Semele_by_Gustave_Moreau.jpg",
+    "image_height": 597,
+    "image_width": 330,
+    "lang": "en",
+    "title": "Jupiter and Semele",
+    "wiki_url": "https://en.wikipedia.org/wiki/Jupiter_and_Semele"
+  },
+  "https://en.wikipedia.org/wiki/Jupiter_and_Semele_(Moreau)": {
+    "extract": "Jupiter et Sémélé is a painting by the French Symbolist artist Gustave Moreau (1826–1898). It depicts a moment from the classical myth of the mortal woman Semele, mother of the god Dionysus, and her lover, Jupiter, the king of the gods. She was treacherously advised by the goddess Juno, Jupiter's wife, to ask him to appear to her in all his divine splendor. He obliged, but, in so doing, brought about her violent death by his divine thunder and lightning. The painting is a representation of \"divinized physical love\" and the overpowering experience that consumes Semele as the god appears in his supreme beauty which has been called \"quite simply the most sumptuous expression imaginable of an orgasm\".",
+    "fetched_at": "2026-12-20T15:10:25.971316+00:00",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Jupiter_and_Semele_by_Gustave_Moreau.jpg/330px-Jupiter_and_Semele_by_Gustave_Moreau.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "image_height": 597,
     "image_width": 330,
     "lang": "en",
@@ -2049,6 +2269,36 @@
     "title": "Koyaanisqatsi",
     "wiki_url": "https://en.wikipedia.org/wiki/Koyaanisqatsi"
   },
+  "https://en.wikipedia.org/wiki/Krystian_Zimerman": {
+    "extract": "Krystian Zimerman is a Polish and Swiss concert pianist, conductor and pedagogue who has been described as one of the greatest pianists of his generation. In 1975, he won the IX International Chopin Piano Competition.",
+    "fetched_at": "2026-12-20T15:10:45.292777+00:00",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Krystian_Zimerman_2018.jpg/330px-Krystian_Zimerman_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_height": 220,
+    "image_width": 330,
+    "lang": "en",
+    "title": "Krystian Zimerman",
+    "wiki_url": "https://en.wikipedia.org/wiki/Krystian_Zimerman"
+  },
+  "https://en.wikipedia.org/wiki/Kuai_Kuai_culture": {
+    "extract": "Kuai Kuai culture is a phenomenon in Taiwan wherein people put snacks of the brand Kuai Kuai next to or on top of machines. People who do this believe that, because the name of the snack—\"Kuai Kuai\"—stands for \"obedient\" or \"well-behaved,\" it will make a device function without errors. As such, it can be commonly found in myriad places of work in Taiwanese society. A rigid set of best practices has arisen surrounding the proper use of Kuai Kuai snacks, such as using green bags only, and ensuring the snacks are not expired.",
+    "fetched_at": "2026-12-20T15:12:36.072638+00:00",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/%E6%94%BE%E5%9C%A8%E9%9B%BB%E8%85%A6%E4%B8%BB%E6%A9%9F%E6%97%81%E7%9A%84%E4%B9%96%E4%B9%96.jpg/330px-%E6%94%BE%E5%9C%A8%E9%9B%BB%E8%85%A6%E4%B8%BB%E6%A9%9F%E6%97%81%E7%9A%84%E4%B9%96%E4%B9%96.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_height": 587,
+    "image_width": 330,
+    "lang": "en",
+    "title": "Kuai Kuai culture",
+    "wiki_url": "https://en.wikipedia.org/wiki/Kuai_Kuai_culture"
+  },
+  "https://en.wikipedia.org/wiki/Kurt_Schwitters": {
+    "extract": "Kurt Hermann Eduard Karl Julius Schwitters was a German artist. He was born in Hanover, Germany, but lived in exile from 1937.",
+    "fetched_at": "2026-12-20T15:10:26.704052+00:00",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Kurt_Schwitters_1927.jpg/330px-Kurt_Schwitters_1927.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_height": 464,
+    "image_width": 330,
+    "lang": "en",
+    "title": "Kurt Schwitters",
+    "wiki_url": "https://en.wikipedia.org/wiki/Kurt_Schwitters"
+  },
   "https://en.wikipedia.org/wiki/LZ77_and_LZ78": {
     "extract": "\nLZ77 and LZ78 are the two lossless data compression algorithms published in papers by Abraham Lempel and Jacob Ziv in 1977 and 1978.\nThey are also known as Lempel-Ziv 1 (LZ1) and Lempel-Ziv 2 (LZ2) respectively. These two algorithms form the basis for many variations including LZW, LZSS, LZMA and others. Besides their academic influence, these algorithms formed the basis of several ubiquitous compression schemes, including the one used in GIF and the DEFLATE algorithm used in PNG and ZIP.",
     "fetched_at": "2026-07-26T11:50:24.358865+00:00",
@@ -2058,6 +2308,16 @@
     "lang": "en",
     "title": "LZ77 and LZ78",
     "wiki_url": "https://en.wikipedia.org/wiki/LZ77_and_LZ78"
+  },
+  "https://en.wikipedia.org/wiki/La_D%C3%A9fense": {
+    "extract": "La Défense is a major business district situated in the Greater Paris metropolitan area in Île-de-France, at the western end of the French capital's historic axis. The district is home to the headquarters of numerous major French and foreign multinationals, as well as that of the Paris Bourse (Euronext) and European Banking Authority; which represents 3,500,000 square metres (38,000,000 sq ft) of office space.",
+    "fetched_at": "2026-12-20T15:09:53.818784+00:00",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/La_D%C3%A9fense_Juin_2025.jpg/330px-La_D%C3%A9fense_Juin_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_height": 220,
+    "image_width": 330,
+    "lang": "en",
+    "title": "La Défense",
+    "wiki_url": "https://en.wikipedia.org/wiki/La_D%C3%A9fense"
   },
   "https://en.wikipedia.org/wiki/Lamb_shift": {
     "extract": "In physics, the Lamb shift, named after Willis Lamb, is an anomalous difference in energy between two electron orbitals in a hydrogen atom. The difference was not predicted by theory and it cannot be derived from the Dirac equation, which predicts identical energies. Hence the Lamb shift is a deviation from theory seen in the differing energies contained by the 2S1/2 and 2P1/2 orbitals of the hydrogen atom.",
@@ -2359,6 +2619,16 @@
     "title": "Marcel Proust",
     "wiki_url": "https://en.wikipedia.org/wiki/Marcel_Proust"
   },
+  "https://en.wikipedia.org/wiki/Margrave_Christian_Ludwig_of_Brandenburg-Schwedt": {
+    "extract": "Margrave Christian Ludwig of Brandenburg-Schwedt, a member of the House of Hohenzollern, was a Margrave of Brandenburg-Schwedt and a military officer of the Prussian Army. The margravial title was given to princes of the Prussian Royal House and did not express a territorial status. He is best known as the recipient of Johann Sebastian Bach's Brandenburg concertos.",
+    "fetched_at": "2026-12-20T15:10:46.163177+00:00",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Christian_Ludwig_Markgraf_von_Brandenburg.jpeg/330px-Christian_Ludwig_Markgraf_von_Brandenburg.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_height": 415,
+    "image_width": 330,
+    "lang": "en",
+    "title": "Margrave Christian Ludwig of Brandenburg-Schwedt",
+    "wiki_url": "https://en.wikipedia.org/wiki/Margrave_Christian_Ludwig_of_Brandenburg-Schwedt"
+  },
   "https://en.wikipedia.org/wiki/Maria_Callas": {
     "extract": "Maria Callas was an American and Greek soprano, and one of the most renowned and influential opera singers of the 20th century. Critics praised her bel canto technique, wide-ranging voice, and dramatic interpretations. Her repertoire ranged from classical opera seria to the bel canto operas of Donizetti, Bellini, and Rossini, and further to the works of Verdi and Puccini, and in her early career to the music dramas of Wagner. Her musical and dramatic talents led to her being hailed as La Divina.",
     "fetched_at": "2026-07-26T11:49:48.895076+00:00",
@@ -2498,6 +2768,16 @@
     "lang": "en",
     "title": "Mencius",
     "wiki_url": "https://en.wikipedia.org/wiki/Mencius"
+  },
+  "https://en.wikipedia.org/wiki/Merzbow": {
+    "extract": "Merzbow  is a Japanese noise project started in 1979 by Masami Akita, best known for a style of harsh noise music. Since 1980, Akita has released over 500 recordings and collaborated with numerous artists. Merzbow has been called \"The King Of Noise\".",
+    "fetched_at": "2026-12-20T15:10:47.039774+00:00",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Merzbow_at_Issue_Room_Project.jpg/330px-Merzbow_at_Issue_Room_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_height": 248,
+    "image_width": 330,
+    "lang": "en",
+    "title": "Merzbow",
+    "wiki_url": "https://en.wikipedia.org/wiki/Merzbow"
   },
   "https://en.wikipedia.org/wiki/Metonymy": {
     "extract": "Metonymy is a figure of speech in which a concept is referred to by the name of something associated with that thing or concept. For example, the word \"suit\" may refer to a person from groups commonly seen wearing business attire, such as business executives, bankers, or lawyers.",
@@ -2728,6 +3008,16 @@
     "lang": "en",
     "title": "Phyllonorycter myricae",
     "wiki_url": "https://en.wikipedia.org/wiki/Phyllonorycter_myricae"
+  },
+  "https://en.wikipedia.org/wiki/Nam_June_Paik": {
+    "extract": "Nam June Paik was a South Korean artist. He worked with a variety of media and is considered to be the founder of video art. He is credited with the first use (1974) of the term \"electronic super highway\" to describe the future of telecommunications.",
+    "fetched_at": "2026-12-20T15:12:23.602162+00:00",
+    "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/30/Portrait_of_Nam_June_Paik-by_Lim_Young-kyun-1981.jpg/330px-Portrait_of_Nam_June_Paik-by_Lim_Young-kyun-1981.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_height": 271,
+    "image_width": 330,
+    "lang": "en",
+    "title": "Nam June Paik",
+    "wiki_url": "https://en.wikipedia.org/wiki/Nam_June_Paik"
   },
   "https://en.wikipedia.org/wiki/Nasrid_dynasty": {
     "extract": "The Nasrid dynasty was an Arab dynasty that ruled the Emirate of Granada from 1232 to 1492. It was the last Muslim dynasty in the Iberian Peninsula and of al-Andalus. Twenty-three sultans ruled Granada from the founding of the dynasty in 1232 by Muhammad I until 1492, when Muhammad XI surrendered all lands to Isabella I of Castile. Today, the most visible evidence of the Nasrid dynasty is the Alhambra palace complex built under their reign.",
@@ -3129,6 +3419,16 @@
     "title": "Phonon",
     "wiki_url": "https://en.wikipedia.org/wiki/Phonon"
   },
+  "https://en.wikipedia.org/wiki/Pierre_de_Meuron": {
+    "extract": "Pierre de Meuron is a Swiss architect and co-founder, alongside Jacques Herzog, of the architectural firm Herzog & de Meuron.",
+    "fetched_at": "2026-12-20T15:10:22.913727+00:00",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Pierre_de_Meuron_HdM.jpg/330px-Pierre_de_Meuron_HdM.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_height": 440,
+    "image_width": 330,
+    "lang": "en",
+    "title": "Pierre de Meuron",
+    "wiki_url": "https://en.wikipedia.org/wiki/Pierre_de_Meuron"
+  },
   "https://en.wikipedia.org/wiki/Polisario_Front": {
     "extract": "The Popular Front for the Liberation of Saguia el-Hamra and Río de Oro, better known by its acronym Polisario Front, is a Sahrawi nationalist liberation movement seeking to end the occupation of Western Sahara through armed resistance and political advocacy.",
     "fetched_at": "2026-07-26T11:53:02.774856+00:00",
@@ -3179,6 +3479,16 @@
     "title": "Potala Palace",
     "wiki_url": "https://en.wikipedia.org/wiki/Potala_Palace"
   },
+  "https://en.wikipedia.org/wiki/Precision_Time_Protocol": {
+    "extract": "The Precision Time Protocol (PTP) is a protocol for clock synchronization throughout a computer network with relatively high precision as compared to using the earlier-developed Network Time Protocol (NTP) and therefore potentially higher accuracy depending on the configuration. In a local area network (LAN), accuracy can be sub-microsecond – making it suitable for measurement and control-systems applications. PTP can be used to synchronize financial transactions, mobile phone tower transmissions, sub-sea acoustic arrays, and networks that require precise timing as an alternative to using the timestamp of satellite navigation signals or where sub-nanosecond accuracy as provided by the White Rabbit Project is unnecessary.",
+    "fetched_at": "2026-12-20T15:10:59.274942+00:00",
+    "image": null,
+    "image_height": null,
+    "image_width": null,
+    "lang": "en",
+    "title": "Precision Time Protocol",
+    "wiki_url": "https://en.wikipedia.org/wiki/Precision_Time_Protocol"
+  },
   "https://en.wikipedia.org/wiki/Presentation_of_the_Virgin_(Tintoretto)": {
     "extract": "Presentation of the Virgin is an oil on canvas painting of the Presentation of Mary by Tintoretto, created c. 1551-1556, in the church of Madonna dell'Orto in Venice. Its diagonals aim to provide a stark contrast to Titian's 1534-1538 work of the same subject. Vasari's Lives of the Artists calls it \"A finished work, and the best-made and most felicitous painting in that place\".",
     "fetched_at": "2026-07-26T11:49:16.751411+00:00",
@@ -3188,6 +3498,16 @@
     "lang": "en",
     "title": "Presentation of the Virgin (Tintoretto)",
     "wiki_url": "https://en.wikipedia.org/wiki/Presentation_of_the_Virgin_(Tintoretto)"
+  },
+  "https://en.wikipedia.org/wiki/Pritzker_Architecture_Prize": {
+    "extract": "The Pritzker Architecture Prize is an international award presented annually \"to honor a living architect or architects whose built work demonstrates a combination of those qualities of talent, vision and commitment which has produced consistent and significant contributions to humanity and the built environment through the art of architecture\". Founded in 1979 by Jay A. Pritzker and his wife Cindy, the award is funded by the Pritzker family and sponsored by the Hyatt Foundation. It is considered to be one of the world's premier architecture prizes, and is often referred to as the Nobel Prize of architecture.",
+    "fetched_at": "2026-12-20T15:10:23.642429+00:00",
+    "image": "https://upload.wikimedia.org/wikipedia/en/f/f0/Medal_of_Pritzker_Architecture_Prize_%28front%29.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "image_height": 312,
+    "image_width": 312,
+    "lang": "en",
+    "title": "Pritzker Architecture Prize",
+    "wiki_url": "https://en.wikipedia.org/wiki/Pritzker_Architecture_Prize"
   },
   "https://en.wikipedia.org/wiki/Probability_axioms": {
     "extract": "The standard probability axioms are the foundations of probability theory introduced by Russian mathematician Andrey Kolmogorov in 1933. Like all axiomatic systems, they outline the basic assumptions underlying the application of probability to fields such as pure mathematics and the physical sciences, while avoiding logical paradoxes.",
@@ -3208,6 +3528,16 @@
     "lang": "en",
     "title": "Portico",
     "wiki_url": "https://en.wikipedia.org/wiki/Portico"
+  },
+  "https://en.wikipedia.org/wiki/Pyotr_Ilyich_Tchaikovsky": {
+    "extract": "Pyotr Ilyich Tchaikovsky was a Russian composer of the Romantic period. He was the first Russian composer whose music made a lasting impression internationally. Tchaikovsky wrote some of the most popular concert and theatrical music in the classical repertoire, including the 1812 Overture, his First Piano Concerto, the Violin Concerto, the Romeo and Juliet Overture-Fantasy, several symphonies, the opera Eugene Onegin, and the ballets Swan Lake, The Sleeping Beauty and The Nutcracker.",
+    "fetched_at": "2026-12-20T15:10:47.892294+00:00",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Tchaikovsky_by_Reutlinger_%28cropped%29.jpg/330px-Tchaikovsky_by_Reutlinger_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_height": 460,
+    "image_width": 330,
+    "lang": "en",
+    "title": "Pyotr Ilyich Tchaikovsky",
+    "wiki_url": "https://en.wikipedia.org/wiki/Pyotr_Ilyich_Tchaikovsky"
   },
   "https://en.wikipedia.org/wiki/Quadratic_gravity": {
     "extract": "Quadratic gravity (QG) is an extension of general relativity obtained by adding all local quadratic-in-curvature terms to the Einstein–Hilbert Lagrangian. Doing this makes the theory renormalizable. This is one of numerous alternatives to general relativity. It has been suggested that consistency with quantum chromodynamics requires these additional quadratic terms.",
@@ -3359,6 +3689,16 @@
     "title": "Rick Rubin",
     "wiki_url": "https://en.wikipedia.org/wiki/Rick_Rubin"
   },
+  "https://en.wikipedia.org/wiki/Roberto_Benigni": {
+    "extract": "Roberto Remigio Benigni is an Italian actor, comedian, screenwriter, and film director. He gained international recognition for writing, directing, and starring in the Holocaust comedy drama film Life Is Beautiful (1997), for which he received the Academy Awards for Best Actor and Best International Feature Film. Benigni is the first, and only, recipient of an Academy Award for Best Actor for a non-English language performance.",
+    "fetched_at": "2026-12-20T15:12:24.477135+00:00",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Roberto_Benigni-5274.jpg/330px-Roberto_Benigni-5274.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_height": 495,
+    "image_width": 330,
+    "lang": "en",
+    "title": "Roberto Benigni",
+    "wiki_url": "https://en.wikipedia.org/wiki/Roberto_Benigni"
+  },
   "https://en.wikipedia.org/wiki/Roman_Forum": {
     "extract": "The Roman Forum, also known by its Latin name Forum Romanum, is a rectangular forum (plaza) surrounded by the ruins of several important ancient government buildings at the centre of the city of Rome. Citizens of the ancient city referred to this space, originally a marketplace, as the Forum Magnum, or simply the Forum.",
     "fetched_at": "2026-07-26T11:17:19.690813+00:00",
@@ -3468,6 +3808,16 @@
     "lang": "en",
     "title": "S&P 500",
     "wiki_url": "https://en.wikipedia.org/wiki/S%26P_500"
+  },
+  "https://en.wikipedia.org/wiki/SANAA": {
+    "extract": "SANAA is an architectural firm based in Tokyo, Japan. It was founded in 1995 by architects Kazuyo Sejima and Ryue Nishizawa, who were awarded the Pritzker Prize in 2010. Notable works include the Toledo Museum of Art's Glass Pavilion in Toledo, Ohio; Grace Farms in New Canaan, Connecticut; the New Museum of Contemporary Art in New York; the Rolex Learning Center at the EPFL in Lausanne; the Serpentine Pavilion in London; the Christian Dior Building in Omotesandō, Tokyo; the 21st Century Museum of Contemporary Art in Kanazawa; the Louvre-Lens Museum in France; and the Bocconi New Campus in Milan.",
+    "fetched_at": "2026-12-20T15:10:24.408544+00:00",
+    "image": null,
+    "image_height": null,
+    "image_width": null,
+    "lang": "en",
+    "title": "SANAA",
+    "wiki_url": "https://en.wikipedia.org/wiki/SANAA"
   },
   "https://en.wikipedia.org/wiki/Sadiq_Khan": {
     "extract": "Sir Sadiq Aman Khan is a British politician who has served as Mayor of London since 2016. He was previously the member of Parliament (MP) for Tooting from 2005 to 2016. A member of the Labour Party, Khan is on the party's soft left and has been ideologically characterised as a social democrat.",
@@ -3878,6 +4228,16 @@
     "lang": "en",
     "title": "Taj Mahal",
     "wiki_url": "https://en.wikipedia.org/wiki/Taj_Mahal"
+  },
+  "https://en.wikipedia.org/wiki/Takeshi_Kitano": {
+    "extract": "Takeshi Kitano , known professionally in comedy and television as Beat Takeshi , is a Japanese comedian, television presenter, actor, filmmaker, and author. In Japan, he has been a household name in variety television since the early 1980s and is regarded as one of the country's \"Big Three\" (ビッグ3) television comedians alongside Tamori and Sanma Akashiya, whereas internationally he is best known as an auteur film director and dramatic actor.",
+    "fetched_at": "2026-12-20T15:12:25.247554+00:00",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Takeshi_Kitano_2017.jpg/330px-Takeshi_Kitano_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_height": 420,
+    "image_width": 330,
+    "lang": "en",
+    "title": "Takeshi Kitano",
+    "wiki_url": "https://en.wikipedia.org/wiki/Takeshi_Kitano"
   },
   "https://en.wikipedia.org/wiki/Talking_statues_of_Rome": {
     "extract": "The talking statues of Rome or the Congregation of Wits provided an outlet for a form of anonymous political expression in Rome. Criticisms in the form of poems or witticisms were posted on well-known statues in Rome, as an early instance of bulletin board. It began in the 16th century and continues to the present day.",
@@ -4449,6 +4809,16 @@
     "title": "XZ Utils backdoor",
     "wiki_url": "https://en.wikipedia.org/wiki/XZ_Utils_backdoor"
   },
+  "https://en.wikipedia.org/wiki/Yasuhisa_Toyota": {
+    "extract": "Yasuhisa Toyota  is a Japanese acoustician, who has been chief acoustician for over 50 projects worldwide, including the Walt Disney Concert Hall, Suntory Hall in Tokyo, the Bard College Performing Arts Center in New York, the Elbphilharmonie in Hamburg, and the Kauffman Center for the Performing Arts in Kansas City. He is the company director and U.S. Representative of Nagata Acoustics of Tokyo.",
+    "fetched_at": "2026-12-20T15:10:25.141326+00:00",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/20130118_Bing_from_the_choral_Terrace_phil_King.jpg/330px-20130118_Bing_from_the_choral_Terrace_phil_King.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_height": 152,
+    "image_width": 330,
+    "lang": "en",
+    "title": "Yasuhisa Toyota",
+    "wiki_url": "https://en.wikipedia.org/wiki/Yasuhisa_Toyota"
+  },
   "https://en.wikipedia.org/wiki/Yayoi_Kusama": {
     "extract": "Yayoi Kusama  is a Japanese contemporary artist who works primarily in sculpture and installation. She is also active in painting, performance, video art, fashion, poetry, fiction, and other arts. Her work is based in conceptual art and shows some attributes of feminism, minimalism, surrealism, art brut, pop art, and abstract expressionism, and is infused with autobiographical, psychological, and sexual content. She has been acknowledged as one of the most important artists to come out of Japan, the world's top-selling female artist, and the world's most successful living artist. Her work influenced that of her contemporaries, including Andy Warhol and Claes Oldenburg.",
     "fetched_at": "2026-07-26T11:17:21.351356+00:00",
@@ -4478,6 +4848,26 @@
     "lang": "en",
     "title": "Yuja Wang",
     "wiki_url": "https://en.wikipedia.org/wiki/Yuja_Wang"
+  },
+  "https://en.wikipedia.org/wiki/Yunchan_Lim": {
+    "extract": "Yunchan Lim is a South Korean pianist. In 2022, he gained widespread recognition when he became the youngest person ever to win the Van Cliburn International Piano Competition at 18 years old. In 2023, he signed an exclusive contract with Decca. His first album on the label, Chopin: Études, won the Piano Award at the 2024 Gramophone Classical Music Awards.",
+    "fetched_at": "2026-12-20T15:10:48.683287+00:00",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Yunchan_Lim_Sofrolimsky.jpg/330px-Yunchan_Lim_Sofrolimsky.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_height": 382,
+    "image_width": 330,
+    "lang": "en",
+    "title": "Yunchan Lim",
+    "wiki_url": "https://en.wikipedia.org/wiki/Yunchan_Lim"
+  },
+  "https://en.wikipedia.org/wiki/Yves_Klein": {
+    "extract": " Yves Klein was a French artist and an important figure in postwar European art. He was a leading member of the French artistic movement of Nouveau réalisme, founded in 1960 by art critic Pierre Restany. Klein was a pioneer in the development of performance art, and is seen as an inspiration to and as a forerunner of minimal art, as well as pop art. He developed and used International Klein Blue.",
+    "fetched_at": "2026-12-20T15:10:37.620138+00:00",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Yves_Klein_in_front_of_one_of_his_canvases_%281962%29_%28cropped%29.jpg/330px-Yves_Klein_in_front_of_one_of_his_canvases_%281962%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_height": 440,
+    "image_width": 330,
+    "lang": "en",
+    "title": "Yves Klein",
+    "wiki_url": "https://en.wikipedia.org/wiki/Yves_Klein"
   },
   "https://en.wikipedia.org/wiki/Zaha_Hadid": {
     "extract": "Dame Zaha Mohammad Hadid was an Iraqi and British architect, artist, and designer. She is recognised as a key figure in the architecture of the late-20th and early-21st centuries. Born in Baghdad, Iraq, Hadid studied mathematics as an undergraduate and later enrolled at the Architectural Association School of Architecture in 1972. In search of an alternative to traditional architectural drawing, and influenced by Suprematism and the Russian avant-garde, Hadid adopted painting as a design tool and abstraction as a method to \"reinvestigate the aborted and untested experiments of Modernism [...] to unveil new fields of building\".",
@@ -4619,6 +5009,16 @@
     "title": "Douglas Adams",
     "wiki_url": "https://it.wikipedia.org/wiki/Douglas_Adams"
   },
+  "https://it.wikipedia.org/wiki/Elbphilharmonie": {
+    "extract": "La Elbphilharmonie è una sala da concerto della città di Amburgo, in Germania, situata nel quartiere di HafenCity.",
+    "fetched_at": "2026-12-20T15:09:51.386195+00:00",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Hamburg_Elbphilharmonie_2016.jpg/330px-Hamburg_Elbphilharmonie_2016.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_height": 190,
+    "image_width": 330,
+    "lang": "it",
+    "title": "Elbphilharmonie",
+    "wiki_url": "https://it.wikipedia.org/wiki/Elbphilharmonie"
+  },
   "https://it.wikipedia.org/wiki/Ernest_Hemingway": {
     "extract": "Ernest Miller Hemingway è stato uno scrittore e giornalista statunitense. \nFu autore di romanzi e di racconti.",
     "fetched_at": "2026-07-26T11:54:58.462034+00:00",
@@ -4749,6 +5149,16 @@
     "title": "J. R. R. Tolkien",
     "wiki_url": "https://it.wikipedia.org/wiki/J._R._R._Tolkien"
   },
+  "https://it.wikipedia.org/wiki/Jean-Fran%C3%A7ois_Lyotard": {
+    "extract": "Jean-François Lyotard è stato un filosofo francese, generalmente associato al post-strutturalismo e conosciuto soprattutto per la sua teoria della postmodernità. Fu assistente alla Sorbona, professore all'università di Paris-Vincennes e insegnò anche in alcuni atenei statunitensi.",
+    "fetched_at": "2026-12-20T15:11:42.234484+00:00",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Jean-Francois_Lyotard.jpg/330px-Jean-Francois_Lyotard.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_height": 489,
+    "image_width": 330,
+    "lang": "it",
+    "title": "Jean-François Lyotard",
+    "wiki_url": "https://it.wikipedia.org/wiki/Jean-Fran%C3%A7ois_Lyotard"
+  },
   "https://it.wikipedia.org/wiki/Johannes_Stark": {
     "extract": "Johannes Stark è stato un fisico tedesco.",
     "fetched_at": "2026-07-26T11:51:47.599955+00:00",
@@ -4849,6 +5259,16 @@
     "title": "Otello",
     "wiki_url": "https://it.wikipedia.org/wiki/Otello"
   },
+  "https://it.wikipedia.org/wiki/Pietra_di_Londra": {
+    "extract": "La Pietra di Londra è un misterioso monolite in calcare che per anni è stato superstiziosamente mantenuto collocato nel suo antico luogo di rinvenimento, una nicchia incassata in un palazzo, di fronte alla stazione di Cannon Street, nella City of London. A causa dello sventramento del palazzo che la ospitava, il 13 maggio 2016 la Pietra di Londra è stata trasferita al Museum of London dove è rimasta esposta e analizzata per stabilire le sue origini geologiche. Nel'ottobre 2018 la Pietra di Londra è stata nuovamente riportata lungo Cannon Street, il luogo delle origini, esattamente presso il numero 111, nell'edificio di fronte alla stazione. Qui viene conservata in una teca di vetro, sotto la scritta London Stone, ed è liberamente visitabile.",
+    "fetched_at": "2026-12-20T15:12:36.829557+00:00",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/The_London_Stone.jpg/330px-The_London_Stone.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_height": 248,
+    "image_width": 330,
+    "lang": "it",
+    "title": "Pietra di Londra",
+    "wiki_url": "https://it.wikipedia.org/wiki/Pietra_di_Londra"
+  },
   "https://it.wikipedia.org/wiki/Polarone": {
     "extract": "Il polarone è una quasiparticella composta da un elettrone più il campo di polarizzazione elettrica che l'accompagna. Un elettrone che si muove in un cristallo interagendo con gli ioni sarà permanentemente circondato da una regione di polarizzazione del reticolo causata dalla deformazione del reticolo degli ioni. L'elettrone attira verso di sé gli ioni caricati positivamente. Muovendosi attraverso il cristallo, l'elettrone porta con sé la distorsione del reticolo, sicché è possibile parlare di nuvola di fononi accompagnante l'elettrone.",
     "fetched_at": "2026-07-26T11:52:06.298749+00:00",
@@ -4888,6 +5308,16 @@
     "lang": "it",
     "title": "Regola di Cramer",
     "wiki_url": "https://it.wikipedia.org/wiki/Regola_di_Cramer"
+  },
+  "https://it.wikipedia.org/wiki/Rote_Armee_Fraktion": {
+    "extract": "La Rote Armee Fraktion, abbreviata in RAF e nelle prime fasi conosciuta comunemente come Banda Baader-Meinhof, è stata uno dei gruppi terroristici di estrema sinistra più importanti e violenti nel periodo successivo alla seconda guerra mondiale. Fondata il 14 maggio 1970 da Andreas Baader, Ulrike Meinhof, Gudrun Ensslin e Horst Mahler, fu attiva fino al 1993 e formalmente disciolta nel 1998.",
+    "fetched_at": "2026-12-20T15:11:30.516325+00:00",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/RAF-Logo.svg/langit-330px-RAF-Logo.svg.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_height": 325,
+    "image_width": 330,
+    "lang": "it",
+    "title": "Rote Armee Fraktion",
+    "wiki_url": "https://it.wikipedia.org/wiki/Rote_Armee_Fraktion"
   },
   "https://it.wikipedia.org/wiki/Supersimmetria": {
     "extract": "In fisica delle particelle la supersimmetria è una teoria che individua una simmetria secondo la quale ad ogni fermione e ad ogni bosone corrispondono rispettivamente un bosone e un fermione di uguale massa.",
